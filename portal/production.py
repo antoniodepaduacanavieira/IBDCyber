@@ -2,6 +2,7 @@
 import json
 import re
 import posixpath
+import html
 from urllib.parse import urljoin
 from xml.sax.saxutils import escape
 
@@ -10,6 +11,8 @@ def enhance(directory, root):
     config = json.loads((root / 'source/production.json').read_text(encoding='utf-8'))
     base = config['canonicalBase'].rstrip('/') + '/'
     urls = []
+    content = json.loads((root / 'source/content.json').read_text(encoding='utf-8-sig'))
+    news = {x['id']:x for x in content['events'] if x.get('newsArticle')}
     css = '\n'.join((root / 'static' / name).read_text(encoding='utf-8-sig') for name in ('site.css', 'theme.css', 'light.css'))
     css = re.sub(r'/\*.*?\*/', '', css, flags=re.S)
     css = re.sub(r'\s+', ' ', css).strip()
@@ -39,6 +42,15 @@ def enhance(directory, root):
             return '<picture><source type="image/webp" srcset="' + variants + '" sizes="(max-width: 700px) 90vw, 600px">' + tag + '</picture>'
         text = re.sub(r'<img\b[^>]*>', picture, text)
         text = text.replace('</head>', f'<link rel="canonical" href="{canonical}"></head>')
+        for item_id, item in news.items():
+            if '/' + item_id + '/' not in '/' + relative:
+                continue
+            lang = 'pt' if relative.startswith('pt/') else 'en'
+            title = html.escape(item['title'][lang], quote=True)
+            description = html.escape(item['summary'][lang], quote=True)
+            meta = f'<meta property="og:type" content="article"><meta property="og:title" content="{title}"><meta property="og:description" content="{description}"><meta property="og:url" content="{canonical}"><meta property="og:site_name" content="IBDCyber"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{title}"><meta name="twitter:description" content="{description}">'
+            schema = {'@context':'https://schema.org','@type':'NewsArticle','headline':item['title'][lang],'description':item['summary'][lang],'inLanguage':'pt-BR' if lang=='pt' else 'en','datePublished':item['publishedAt'],'dateModified':item['reviewedAt'],'mainEntityOfPage':canonical,'author':{'@type':'Organization','name':'IBDCyber'},'publisher':{'@type':'Organization','name':'Instituto Brasileiro de Defesa Cibernética'},'citation':[item['sourceUrl']]+[s['url'] for s in item.get('relatedSources',[])]}
+            text = text.replace('</head>', meta+'<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('</','<\\/')+'</script></head>')
         text = re.sub(r'(<link rel="alternate" hreflang="[^"]+" href=")([^"]+)',
                       lambda m: m[1] + urljoin(canonical, m[2]), text)
         if relative.startswith(('pt/', 'en/')):

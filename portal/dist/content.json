@@ -630,6 +630,12 @@
         "intro": "A Frente Parlamentar de Apoio à Cibersegurança e à Defesa Cibernética foi instituída no Senado pela Resolução nº 55/2024.",
         "sections": [
           {
+            "heading": "IA e cibersegurança no Senado",
+            "paragraphs": [
+              "A audiência de 9 de dezembro de 2026 integra os registros desta agenda. O Senado disponibiliza a gravação, a intervenção de Diego de Araújo e as notas que registram a menção de Jorge Seif ao IBDCyber."
+            ]
+          },
+          {
             "heading": "A relação com o IBDCyber",
             "paragraphs": [
               "A instalação ocorreu em 25 de março de 2025. O Senado registra a designação de Carlos Diego de Araújo Pinto e Lima como secretário executivo. O Instituto o apresenta como diretor-presidente. Esses registros identificam funções distintas; não comprovam subordinação jurídica entre as instituições."
@@ -655,6 +661,12 @@
         "description": "Learn about Brazil's parliamentary group supporting cybersecurity and cyber defence and consult official Senate records.",
         "intro": "The Frente Parlamentar de Apoio à Cibersegurança e à Defesa Cibernética was established within the Senate by Resolution 55/2024.",
         "sections": [
+          {
+            "heading": "AI and cybersecurity in the Senate",
+            "paragraphs": [
+              "The hearing of 9 December 2026 is part of this parliamentary record. The Senate provides the recording, Diego de Araújo’s contribution and the transcript recording Jorge Seif’s reference to IBDCyber."
+            ]
+          },
           {
             "heading": "The relationship with IBDCyber",
             "paragraphs": [
@@ -2573,35 +2585,47 @@
     {
       "id": "audiencia-publica-seguranca-cibernetica",
       "title": {
-        "pt": "Em breve: audiência pública sobre segurança cibernética no Senado Federal",
-        "en": "Coming soon: public hearing on cybersecurity in the Federal Senate"
+        "pt": "Preparação da audiência sobre IA e cibersegurança",
+        "en": "Preparations for the AI and cybersecurity hearing"
       },
       "summary": {
-        "pt": "O IBDCyber informa que prepara uma audiência pública sobre segurança cibernética no Senado Federal. Data e programação serão divulgadas após confirmação.",
-        "en": "IBDCyber announces preparations for a public hearing on cybersecurity in the Federal Senate. The date and programme will be published once confirmed."
+        "pt": "Registro da preparação do debate realizado em 9 de dezembro de 2026 na CCT. A cobertura reúne vídeo e documentos oficiais.",
+        "en": "Background to the hearing held by CCT on 9 December 2026. Coverage includes video and official documents."
       },
       "body": {
         "pt": [
-          "Segundo informação fornecida pelo Instituto, está em preparação uma audiência pública no Senado Federal para tratar de segurança cibernética, com atuação do IBDCyber nessa agenda.",
-          "A data, a comissão responsável, os participantes e a forma de acompanhamento ainda serão confirmados. Este comunicado será atualizado com o registro oficial do Senado quando disponível. Para informações institucionais, escreva a administrativo@ibdcyber.org.br."
+          "A audiência foi realizada em 9 de dezembro de 2026. Este registro preserva o histórico de preparação do debate. A cobertura atualizada está disponível no link abaixo."
         ],
         "en": [
-          "According to information provided by the Institute, a public hearing on cybersecurity is being prepared in the Federal Senate, with IBDCyber participating in this agenda.",
-          "The date, responsible committee, participants and viewing arrangements remain to be confirmed. This announcement will be updated with the official Senate record when available. For institutional enquiries, email administrativo@ibdcyber.org.br."
+          "The hearing took place on 9 December 2026. This entry preserves the background to the debate. Updated coverage is linked below."
         ]
       },
       "date": "2026-11-15",
       "displayDate": {
-        "pt": "Data a confirmar",
-        "en": "Date to be confirmed"
+        "pt": "Registro de novembro de 2026",
+        "en": "November 2026 record"
       },
       "type": {
-        "pt": "Em preparação",
-        "en": "In preparation"
+        "pt": "Registro preparatório",
+        "en": "Preparatory record"
       },
       "sourceType": "institutional-notice",
       "sourceLabel": "IBDCyber",
-      "sourceDate": "2026-11-15"
+      "sourceDate": "2026-11-15",
+      "relatedSources": [
+        {
+          "label": {
+            "pt": "Ler a cobertura e assistir ao debate",
+            "en": "Read the coverage and watch the debate"
+          },
+          "url": "/pt/agenda/front-debate-ia-ciberseguranca-2026-12-09/",
+          "urlByLanguage": {
+            "pt": "/pt/agenda/front-debate-ia-ciberseguranca-2026-12-09/",
+            "en": "/en/activity/front-debate-ia-ciberseguranca-2026-12-09/"
+          }
+        }
+      ],
+      "reviewedAt": "2026-12-11"
     },
     {
       "id": "front-installation",
@@ -2803,59 +2827,160 @@
     {
       "id": "requerimento-102-2026-ia-ciberseguranca",
       "title": {
-        "pt": "Audiência pública proposta: IA e cibersegurança",
-        "en": "Proposed public hearing: AI and cybersecurity"
+        "pt": "REQ 102/2026: da proposta à audiência",
+        "en": "Request 102/2026: from proposal to hearing"
       },
       "summary": {
-        "pt": "Jorge Seif apresenta o REQ 102/2026 na CCT. Pedido em pauta para 25/11; audiência ainda sem data confirmada.",
-        "en": "Jorge Seif submits request 102/2026 to CCT. On the 25 November agenda; hearing date not yet confirmed."
+        "pt": "Registro da preparação do debate realizado em 9 de dezembro de 2026 na CCT. A cobertura reúne vídeo e documentos oficiais.",
+        "en": "Background to the hearing held by CCT on 9 December 2026. Coverage includes video and official documents."
       },
       "date": "2026-11-18",
-      "reviewedAt": "2026-11-21",
+      "reviewedAt": "2026-12-11",
       "displayDate": {
-        "pt": "Pedido em pauta: 25/11/2026",
-        "en": "Request on agenda: 25 November 2026"
+        "pt": "Registro de novembro de 2026",
+        "en": "November 2026 record"
       },
       "type": {
-        "pt": "Audiência proposta",
-        "en": "Proposed hearing"
+        "pt": "Registro preparatório",
+        "en": "Preparatory record"
       },
-      "featured": true,
       "sourceLabel": "Senado Federal",
       "sourceUrl": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176454",
       "body": {
         "pt": [
-          "O senador Jorge Seif (PL/SC) apresentou, em 18 de novembro, o REQ 102/2026 à Comissão de Ciência, Tecnologia, Inovação e Informática (CCT). O pedido propõe uma audiência sobre agentes autônomos, inteligência artificial de fronteira e seus efeitos na segurança cibernética.",
-          "O debate proposto abrange a competição tecnológica entre Estados Unidos e China e os riscos para serviços essenciais. O texto sugere representantes do governo, das Forças Armadas e do setor privado, sem confirmar presenças.",
-          "Na consulta de 21/11/2026, o pedido integra a pauta da reunião deliberativa da CCT de 25/11, às 10h, horário de Brasília. A audiência ainda não tem data confirmada."
+          "A audiência foi realizada em 9 de dezembro de 2026. Este registro preserva o histórico de preparação do debate. A cobertura atualizada está disponível no link abaixo."
         ],
         "en": [
-          "Senator Jorge Seif (PL/SC) submitted request 102/2026 to the Science, Technology, Innovation and Informatics Committee (CCT) on 18 November. It proposes a hearing on autonomous agents, frontier artificial intelligence and their cybersecurity implications.",
-          "The proposed discussion covers US-China technology competition and risks to essential services. The text suggests government, military and private-sector representatives, without confirming attendance.",
-          "As checked on 21 November 2026, the request is on the agenda for CCT’s deliberative meeting on 25 November at 10 a.m., Brasília time. The hearing date remains unconfirmed."
+          "The hearing took place on 9 December 2026. This entry preserves the background to the debate. Updated coverage is linked below."
         ]
       },
       "relatedSources": [
         {
           "label": {
-            "pt": "Pauta da CCT: 25/11/2026",
-            "en": "CCT agenda: 25 November 2026"
+            "pt": "Ler a cobertura e assistir ao debate",
+            "en": "Read the coverage and watch the debate"
           },
-          "url": "https://legis.senado.leg.br/atividade/comissoes/comissao/1363/reuniao/15050"
+          "url": "/pt/agenda/front-debate-ia-ciberseguranca-2026-12-09/",
+          "urlByLanguage": {
+            "pt": "/pt/agenda/front-debate-ia-ciberseguranca-2026-12-09/",
+            "en": "/en/activity/front-debate-ia-ciberseguranca-2026-12-09/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "front-debate-ia-ciberseguranca-2026-12-09",
+      "title": {
+        "pt": "CCT debate inteligência artificial e impactos na cibersegurança",
+        "en": "Senate committee debates AI and cybersecurity implications"
+      },
+      "summary": {
+        "pt": "Audiência realizada em 9 de dezembro de 2026 reuniu Parlamento, governo e setor privado. Assista ao debate e à participação de Diego de Araújo.",
+        "en": "The hearing held on 9 December 2026 brought together Parliament, government and industry. Watch the debate and Diego de Araújo’s contribution."
+      },
+      "date": "2026-12-09",
+      "reviewedAt": "2026-12-11",
+      "publishedAt": "2026-12-11",
+      "displayDate": {
+        "pt": "9 de dezembro de 2026",
+        "en": "9 December 2026"
+      },
+      "type": {
+        "pt": "Audiência realizada",
+        "en": "Completed hearing"
+      },
+      "sourceLabel": "Senado Federal",
+      "sourceUrl": "https://legis.senado.leg.br/atividade/comissoes/comissao/1363/reuniao/15137",
+      "featured": true,
+      "newsArticle": true,
+      "videoUrl": "https://www.youtube.com/watch?v=awPkkn38wXU",
+      "clipUrl": "https://www12.senado.leg.br/portalcedoc/pcedoc/2026/20261209/20261209132103_2103676.MP4",
+      "body": {
+        "pt": [
+          "A Comissão de Ciência, Tecnologia, Inovação e Informática do Senado realizou, em 9 de dezembro, uma audiência pública sobre inteligência artificial e segurança cibernética. O encontro atendeu aos requerimentos 102 e 103/2026, do senador Jorge Seif, e discutiu agentes autônomos, IA de fronteira e a competição tecnológica entre Estados Unidos e China.",
+          "O registro de resultado reúne representantes da Anatel, do GSI, da Abin, da Escola Nacional de Defesa Cibernética e de empresas de tecnologia. A sessão foi realizada em formato semipresencial."
+        ],
+        "en": [
+          "On 9 December, the Senate’s Science, Technology, Innovation and Informatics Committee held a public hearing on artificial intelligence and cybersecurity. Convened under requests 102 and 103/2026 by Senator Jorge Seif, it addressed autonomous agents, frontier AI and US-China technology competition.",
+          "The official outcome lists representatives from Anatel, GSI, Abin, the National Cyber Defence School and technology companies. The session combined in-person and remote participation."
+        ]
+      },
+      "sections": [
+        {
+          "heading": {
+            "pt": "O Instituto na agenda parlamentar",
+            "en": "The Institute and the parliamentary agenda"
+          },
+          "paragraphs": {
+            "pt": [
+              "Nas notas da sessão, Jorge Seif menciona o Instituto Brasileiro de Defesa Cibernética como apoio à Frente Parlamentar. O registro evidencia a presença do Instituto no debate sobre políticas públicas de segurança cibernética.",
+              "Diego de Araújo, diretor-presidente do IBDCyber e identificado pelo Senado como secretário-executivo da Frente, também participou. Em sua intervenção, chamou atenção para a transição à criptografia pós-quântica. O trecho está disponível no acervo audiovisual do Senado."
+            ],
+            "en": [
+              "In the session transcript, Jorge Seif describes Instituto Brasileiro de Defesa Cibernética as supporting the parliamentary front. The record documents the Institute’s presence in the cybersecurity policy debate.",
+              "Diego de Araújo, IBDCyber’s president and identified by the Senate as the front’s executive secretary, also took part. His contribution highlighted the transition to post-quantum cryptography. The excerpt is available in the Senate’s audiovisual archive."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "pt": "Governança, riscos e capacidade de resposta",
+            "en": "Governance, risk and response capabilities"
+          },
+          "paragraphs": {
+            "pt": [
+              "A apresentação disponibilizada pelo GSI trata da governança da IA ao longo de seu ciclo de vida, do desenvolvimento ao monitoramento, distinguindo falhas não intencionais de ameaças deliberadas.",
+              "O material apresentado pela Cisco aborda a redução do tempo disponível para reagir à exploração de vulnerabilidades e o papel dos governos na segurança cibernética. As apresentações estão disponíveis abaixo para consulta direta."
+            ],
+            "en": [
+              "The presentation published by GSI examines AI governance across its lifecycle, from development to monitoring, distinguishing unintentional failures from deliberate threats.",
+              "Cisco’s presentation addresses the shrinking time available to respond to vulnerability exploitation and the role of governments in cybersecurity. Both presentations are linked below."
+            ]
+          }
+        }
+      ],
+      "relatedSources": [
+        {
+          "label": {
+            "pt": "Gravação completa na TV Senado",
+            "en": "Full recording from TV Senado"
+          },
+          "url": "https://www.youtube.com/watch?v=awPkkn38wXU"
         },
         {
           "label": {
-            "pt": "Texto do requerimento (PDF)",
-            "en": "Request text (PDF)"
+            "pt": "Participação de Diego de Araújo (vídeo)",
+            "en": "Diego de Araújo’s contribution (video)"
           },
-          "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/abe10ac9-8ba8-493b-8bca-d641440f76fc"
+          "url": "https://www12.senado.leg.br/portalcedoc/pcedoc/2026/20261209/20261209132103_2103676.MP4"
         },
         {
           "label": {
-            "pt": "Cobertura do Atlas Público",
-            "en": "Atlas Público coverage"
+            "pt": "Notas taquigráficas da sessão",
+            "en": "Session transcript"
           },
-          "url": "https://atlaspublico.com.br/senado/noticias/seif-pede-audiencia-na-cct-sobre-ia-de-fronteira-disputa-103207"
+          "url": "https://www25.senado.leg.br/web/atividade/notas-taquigraficas/-/notas/r/15137"
+        },
+        {
+          "label": {
+            "pt": "Resultado oficial da audiência (PDF)",
+            "en": "Official hearing outcome (PDF)"
+          },
+          "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/5fd445c7-2ed4-4d47-9271-a0427573aa84"
+        },
+        {
+          "label": {
+            "pt": "Apresentação do GSI (PDF)",
+            "en": "GSI presentation (PDF)"
+          },
+          "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/c24129c1-9900-48c7-999a-09d6f6968501"
+        },
+        {
+          "label": {
+            "pt": "Apresentação da Cisco (PDF)",
+            "en": "Cisco presentation (PDF)"
+          },
+          "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/56084d77-8662-4f7e-a48e-a2d16051249f"
         }
       ]
     }

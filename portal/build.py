@@ -81,17 +81,23 @@ for lang in ['pt','en']:
    body='<main id="main">'+heading(lang,title,label,summary,parent)+'<div class="wrap article-layout"><aside class="side-nav">'+link(parent,lang,tx(lang,'Voltar à listagem','Back to listing'))+'</aside><article class="body-content">'
    img='rsa' if 'rsa' in item['id'].lower() else 'mission' if 'miss' in item['id'].lower() else None
    if img:body+=f'<figure><img src="/assets/{img}.png" alt="{esc(title)}"><figcaption>{tx(lang,"Registro da apresentação institucional do IBDCyber.","Image from the IBDCyber institutional presentation.")}</figcaption></figure>'
+   if item.get('videoUrl'):
+    body+='<section class="debate-watch"><p class="eyebrow">'+tx(lang,'Audiência realizada · 09/12/2026','Completed hearing · 9 December 2026')+'</p><h2>'+tx(lang,'Assista e compartilhe o debate','Watch and share the debate')+'</h2><div class="buttons"><a class="button" href="'+esc(item['videoUrl'])+'">'+tx(lang,'Assistir à gravação completa','Watch the full recording')+' ↗</a><a class="text-link" href="'+esc(item['clipUrl'])+'">'+tx(lang,'Ver a participação de Diego','Watch Diego’s contribution')+' ↗</a></div></section>'
    body+=''.join('<p>'+esc(p)+'</p>' for p in paras)
+   for s in item.get('sections',[]):
+    body+='<section><h2>'+esc(s['heading'][lang])+'</h2>'+''.join('<p>'+esc(v)+'</p>' for v in s['paragraphs'][lang])+'</section>'
    if item.get('agenda'): body+='<h2>'+tx(lang,'Pauta','Agenda')+'</h2><ul>'+''.join('<li>'+esc(topic)+'</li>' for topic in item['agenda'][lang])+'</ul>'
    if item.get('sourceType')=='institutional-notice':
     body+='<div class="source-box"><strong>'+tx(lang,'Comunicado do IBDCyber','IBDCyber announcement')+'</strong><p>'+tx(lang,'Data do comunicado: ','Announcement date: ')+esc(item.get('sourceDate',item['date']))+'</p></div>'
    else:
     body+=f'<div class="source-box"><strong>{tx(lang,"Fonte","Source")}: {esc(item["sourceLabel"])}</strong><p><a href="{esc(item["sourceUrl"])}">{tx(lang,"Abrir documento ou página de origem","Open source document or page")} ↗</a></p><span>{tx(lang,"Referência conferida em: ","Source checked on: ")+esc(item.get("reviewedAt",item.get("date","2026-10-17")))}</span></div>'
    if item.get('relatedSources'):
-    body+='<section><h2>'+tx(lang,'Documentos e cobertura','Documents and coverage')+'</h2><ul>'+''.join('<li><a href="'+esc(s['url'])+'">'+esc(s['label'][lang])+'</a></li>' for s in item['relatedSources'])+'</ul></section>'
+    body+='<section><h2>'+tx(lang,'Documentos e cobertura','Documents and coverage')+'</h2><ul>'+''.join('<li><a href="'+esc(s.get('urlByLanguage',{}).get(lang,s['url']))+'">'+esc(s['label'][lang])+'</a></li>' for s in item['relatedSources'])+'</ul></section>'
+   if item.get('newsArticle'):
+    body+='<div class="share-story"><button class="button light" type="button" data-share-story>'+tx(lang,'Compartilhar esta cobertura','Share this coverage')+'</button><p data-share-status role="status"></p></div>'
    body+='</article></div></main>'
    save(detail(kind,item,lang),title,summary,body,parent,lang,detail(kind,item,'en' if lang=='pt' else 'pt'))
-   index[lang].append({'title':title,'description':summary,'text':' '.join(paras+item.get('agenda',{}).get(lang,[])),'url':detail(kind,item,lang)})
+   index[lang].append({'title':title,'description':summary,'text':' '.join(paras+item.get('agenda',{}).get(lang,[])+[v for s in item.get('sections',[]) for v in s['paragraphs'][lang]]),'url':detail(kind,item,lang)})
  title=tx(lang,'Mapa do site','Site map');body='<main id="main">'+heading(lang,title,tx(lang,'Navegação','Navigation'),tx(lang,'Todas as páginas do portal em um só lugar.','All portal pages in one place.'))+'<section class="section"><div class="wrap"><ul class="sitemap-list">'+''.join('<li>'+link(id,lang)+'</li>' for id in pages)+'</ul></div></section></main>'
  save(href('sitemap',lang),title,title,body,'sitemap',lang)
  title=tx(lang,'Buscar no portal','Search the portal');payload=json.dumps(index[lang],ensure_ascii=False).replace('</','<\\/')

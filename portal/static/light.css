@@ -159,6 +159,7 @@ body{background:#fffefa;color:var(--ink);font-size:18px}
 .parliament-timeline time{font-weight:600;color:#264b58}.timeline-status{display:block;font-size:13px;color:#52636a;margin-top:5px}
 .parliament-timeline h3{font-size:23px;line-height:1.4;margin:10px 0}
 .agenda-group{margin:32px 0}.agenda-group[hidden]{display:none}
+.debate-cover{background:#123846;color:#fff;padding:32px;min-height:260px;border-top:4px solid #b59a5e;display:flex;flex-direction:column;justify-content:space-between;gap:24px}.debate-cover h3{font-size:32px;line-height:1.2;margin:0;color:#fff}.debate-cover>span{font-size:14px;color:#e6edef}.debate-feature .featured-record-text{padding:24px}.debate-watch{background:#edf2f1;border-left:4px solid #987437;padding:24px;margin-bottom:32px}.debate-watch .buttons{align-items:center}.debate-watch .text-link{white-space:normal}.share-story{border-top:1px solid #ced8d8;padding-top:24px;margin-top:30px}
 .hearing-spotlight{background:#f3f1e9;border-top:3px solid #ad8b43;border-bottom:1px solid #d8d8ce}
 .hearing-spotlight .spotlight-grid{grid-template-columns:110px minmax(0,1.3fr) minmax(0,1fr) auto;gap:22px;padding-top:20px;padding-bottom:20px}
 .hearing-spotlight .spotlight-label{color:#284957;border-color:#d4d4c7;font-size:12px}

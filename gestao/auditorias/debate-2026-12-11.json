@@ -1,0 +1,124 @@
+{
+  "layout": [
+    {
+      "route": "pt",
+      "width": 360,
+      "overflow": 0
+    },
+    {
+      "route": "en",
+      "width": 360,
+      "overflow": 0
+    },
+    {
+      "route": "pt/agenda/front-debate-ia-ciberseguranca-2026-12-09",
+      "width": 360,
+      "overflow": 0
+    },
+    {
+      "route": "en/activity/front-debate-ia-ciberseguranca-2026-12-09",
+      "width": 360,
+      "overflow": 0
+    },
+    {
+      "route": "pt/fpciberseg",
+      "width": 360,
+      "overflow": 0
+    },
+    {
+      "route": "en/fpciberseg",
+      "width": 360,
+      "overflow": 0
+    },
+    {
+      "route": "pt/agenda",
+      "width": 360,
+      "overflow": 0
+    },
+    {
+      "route": "en/activity",
+      "width": 360,
+      "overflow": 0
+    },
+    {
+      "route": "pt",
+      "width": 1440,
+      "overflow": 0
+    },
+    {
+      "route": "en",
+      "width": 1440,
+      "overflow": 0
+    },
+    {
+      "route": "pt/agenda/front-debate-ia-ciberseguranca-2026-12-09",
+      "width": 1440,
+      "overflow": 0
+    },
+    {
+      "route": "en/activity/front-debate-ia-ciberseguranca-2026-12-09",
+      "width": 1440,
+      "overflow": 0
+    },
+    {
+      "route": "pt/fpciberseg",
+      "width": 1440,
+      "overflow": 0
+    },
+    {
+      "route": "en/fpciberseg",
+      "width": 1440,
+      "overflow": 0
+    },
+    {
+      "route": "pt/agenda",
+      "width": 1440,
+      "overflow": 0
+    },
+    {
+      "route": "en/activity",
+      "width": 1440,
+      "overflow": 0
+    }
+  ],
+  "axe": [
+    {
+      "route": "pt",
+      "violations": []
+    },
+    {
+      "route": "en",
+      "violations": []
+    },
+    {
+      "route": "pt/agenda/front-debate-ia-ciberseguranca-2026-12-09",
+      "violations": []
+    },
+    {
+      "route": "en/activity/front-debate-ia-ciberseguranca-2026-12-09",
+      "violations": []
+    },
+    {
+      "route": "pt/fpciberseg",
+      "violations": []
+    },
+    {
+      "route": "en/fpciberseg",
+      "violations": []
+    },
+    {
+      "route": "pt/agenda",
+      "violations": []
+    },
+    {
+      "route": "en/activity",
+      "violations": []
+    }
+  ],
+  "checks": {
+    "schema": "NewsArticle",
+    "video": 2,
+    "share": "Link para compartilhar: https://ibdcyber.org.br/pt/agenda/front-debate-ia-ciberseguranca-2026-12-09/index.html",
+    "language": true
+  }
+}
