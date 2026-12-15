@@ -91,3 +91,7 @@ Fonte de 14/12 sobre as propostas em discussão https://www12.senado.leg.br/noti
 Esta versão substitui a anterior. Capa em PT e EN centrada na audiência, sem player individual. Na matéria, gravação completa e Agência Senado em destaque. Participação do IBDCyber com identificação do diretor-presidente e player no final. Prévia social com mesa da CCT, quadro da TV Senado extraído do vídeo fornecido. Referências ao cargo revistas nas páginas institucionais.
 
 150 HTMLs verificados, reconstrução idêntica, ZIP íntegro. Conferência em Edge com 375 e 1440 px, PT e EN, via HTTP e abertura direta, incluindo ordem das seções e reprodução. Inspeção visual da faixa e da seção final. Pacote para a HostGator em entregas/IBDCyber-portal-20261215T233150397847Z.zip. Upload pendente.
+
+## Publicação confirmada em 15/12/2026
+
+Versão IBDCyber-portal-20261215T233150397847Z.zip publicada na HostGator. Os 18 arquivos alterados foram conferidos byte a byte via HTTPS. Capas PT e EN também validadas com www. MP4 com resposta parcial HTTP 206. Cópia local dos arquivos substituídos. Esta publicação resolve a pendência de upload da revisão editorial acima.

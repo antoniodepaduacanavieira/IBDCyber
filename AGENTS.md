@@ -30,3 +30,7 @@ O repositório central usa a branch master. Registrar e enviar alterações para
 Publicação do portal e sincronização de código são operações distintas. A hospedagem externa recebe somente o conteúdo de portal/dist. Sites possui identidade própria em portal/.openai/hosting.json; preservar essa identidade e usar a skill Sites ao publicar. Não enviar a raiz do projeto como conteúdo público do site.
 
 Ao terminar, atualizar gestao/STATUS.md com resultado, verificações realizadas e pendências reais. Não afirmar que um ambiente de nuvem está funcionando sem uma execução confirmada.
+
+## Publicação de versões concluídas
+
+Por preferência do responsável, publicar na HostGator ao concluir atualizações do portal, salvo pedido de prévia ou indicação contrária. Manter a entrega ZIP. No PC configurado, usar o publicador local em %LOCALAPPDATA%\IBDCyber\publish.py com Python do sistema e argumentos deploy, nome do ZIP publicado e nome do novo ZIP em entregas. Conferir a versão anterior em gestao/STATUS.md. O publicador usa o Gerenciador de Credenciais do Windows, confere a pasta pública, salva os arquivos substituídos e verifica o resultado via HTTPS. Não sobrescrever alterações externas divergentes. Em outro ambiente, sem acesso configurado, informar a pendência. Nunca registrar credenciais no repositório.
