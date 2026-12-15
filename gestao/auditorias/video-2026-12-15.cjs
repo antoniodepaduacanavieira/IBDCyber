@@ -13,9 +13,20 @@ for(const width of [375,1440]){
  for(const page of ['home','article']){
  const area=p.locator('.cct-media');
  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
- assert.ok((await area.locator('.cct-press').getAttribute('href')).includes('debatedores-pedem-agencia'));
- assert.ok((await area.locator('.cct-links a').first().getAttribute('href')).includes('awPkkn38wXU'));
- if(page==='article')assert.equal(await p.locator('meta[property="og:image"]').count(),1);
+ if(page==='home'){
+  const lead=p.locator('.hearing-spotlight');
+  assert.equal(await p.locator('video').count(),0);
+  assert.doesNotMatch(await lead.innerText(),/Diego/i);
+  if(!local && lang==='pt')await lead.screenshot({path:process.env.TEMP+'/home'+width+'.jpg'});
+  await lead.locator('a').click();
+  continue;
+ }
+ assert.equal(await p.locator('article > .cct-media:last-child').count(),1);
+ assert.doesNotMatch(await p.locator('article').evaluate(a=>a.innerText.split(a.querySelector('.cct-media h2').innerText)[0]),/Diego/i);
+ assert.match(await area.innerText(),/Diego de Araújo, (diretor-presidente do|president of) IBDCyber/);
+ assert.ok((await p.locator('.cct-press').getAttribute('href')).includes('debatedores-pedem-agencia'));
+ assert.ok((await p.locator('.cct-inner .button').getAttribute('href')).includes('awPkkn38wXU'));
+ assert.ok((await p.locator('meta[property="og:image"]').getAttribute('content')).endsWith('cct-senado-2026.jpg'));
  const video=area.locator('video');
  await video.evaluate(async v=>{let i=new Image();i.src=v.poster;await i.decode()});
  if(!local && lang==='pt')await area.screenshot({path:process.env.TEMP+'/'+page+width+'.jpg'});
@@ -23,7 +34,7 @@ for(const width of [375,1440]){
  await p.waitForFunction(()=>document.querySelector('video').currentTime>0.15);
  assert.ok(await video.evaluate(v=>v.duration>132 && v.duration<133 && v.videoWidth===1280));
  console.log(width,lang,local,page,'OK');
- if(page==='home')await area.locator('.cct-links a').last().click();
+
  }
  }
  }

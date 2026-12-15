@@ -1,6 +1,6 @@
 import json,html,re,shutil
 from portable import make_portable
-from redesign import render_home, hearing_media
+from redesign import render_home, hearing_media, hearing_links
 from journeys import pathways, timeline, agenda_groups
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent; DIST=ROOT/'dist'
@@ -48,9 +48,9 @@ def standard(id,lang):
  elif id=='contact':extra='<div class="buttons"><a class="button" href="https://www.instagram.com/institutociberbr/">Instagram @institutociberbr ↗</a></div>'
  elif id=='front':extra='<div class="source-box">'+tx(lang,'Registro oficial da Frente no Senado Federal','Official Senate record for the parliamentary front')+': <a href="https://www25.senado.leg.br/web/atividade/conselhos/-/conselho/FPCIBERSEG">FPCIBERSEG ↗</a><br>'+tx(lang,'Secretaria Executiva: registro de 25/03/2025','Executive Secretary: record of 25 March 2025')+': <a href="https://legis.senado.leg.br/atividade/comissoes/comissao/2716/reuniao/13380">'+tx(lang,'Consultar registro','View record')+' ↗</a></div>'
  if id in ['front','leadership']:
-  extra+='<div class="source-box"><strong>'+tx(lang,'Designação pessoal documentada','Documented personal appointment')+'</strong><p>'+tx(lang,'O resultado da reunião de 25/03/2025 registra a designação de Carlos Diego de Araújo Pinto e Lima como Secretário Executivo da FPCIBERSEG. O registro comprova a função pessoal naquela data; não constitui instrumento de parceria entre o Instituto e a Frente.','The record of the meeting on 25 March 2025 names Carlos Diego de Araújo Pinto e Lima as Executive Secretary of FPCIBERSEG. It documents a personal appointment on that date; it is not a partnership agreement between the Institute and the Front.')+'</p><a href="https://legis.senado.gov.br/sdleg-getter/documento/download/b0c46488-a5c9-4af2-acc7-cc2272e97218">'+tx(lang,'Resultado oficial, página 2 (PDF)','Official meeting outcome, page 2 (PDF)')+'</a></div>'
+  extra+='<div class="source-box"><strong>'+tx(lang,'Designação pessoal documentada','Documented personal appointment')+'</strong><p>'+tx(lang,'O resultado da reunião de 25/03/2025 registra a designação de Carlos Diego de Araújo Pinto e Lima, diretor-presidente do IBDCyber, como Secretário Executivo da FPCIBERSEG. O registro comprova a função pessoal naquela data; não constitui instrumento de parceria entre o Instituto e a Frente.','The record of the meeting on 25 March 2025 names Carlos Diego de Araújo Pinto e Lima, president of IBDCyber, as Executive Secretary of FPCIBERSEG. It documents a personal appointment on that date; it is not a partnership agreement between the Institute and the Front.')+'</p><a href="https://legis.senado.gov.br/sdleg-getter/documento/download/b0c46488-a5c9-4af2-acc7-cc2272e97218">'+tx(lang,'Resultado oficial, página 2 (PDF)','Official meeting outcome, page 2 (PDF)')+'</a></div>'
  pic=''
- if id=='leadership':pic=f'<figure><img class="portrait" src="/assets/director.png" alt="Carlos Diego de Araújo" width="880" height="1280"><figcaption>{tx(lang,"Acervo da apresentação institucional do IBDCyber.","From the IBDCyber institutional presentation.")}</figcaption></figure>'
+ if id=='leadership':pic=f'<figure><img class="portrait" src="/assets/director.png" alt="{tx(lang,'Carlos Diego de Araújo, diretor-presidente do IBDCyber','Carlos Diego de Araújo, president of IBDCyber')}" width="880" height="1280"><figcaption>{tx(lang,"Acervo da apresentação institucional do IBDCyber.","From the IBDCyber institutional presentation.")}</figcaption></figure>'
  listing=''
  if id=='knowledge':listing=filters(data['knowledge'],'topic',lang)+'<div class="small-grid">'+''.join(resource(x,lang) for x in data['knowledge'])+'</div>'
  if id=='agenda':listing=filters(data['events'],'type',lang)+agenda_groups(data['events'],lang,event)
@@ -82,7 +82,7 @@ for lang in ['pt','en']:
    img='rsa' if 'rsa' in item['id'].lower() else 'mission' if 'miss' in item['id'].lower() else None
    if img:body+=f'<figure><img src="/assets/{img}.png" alt="{esc(title)}"><figcaption>{tx(lang,"Registro da apresentação institucional do IBDCyber.","Image from the IBDCyber institutional presentation.")}</figcaption></figure>'
    if item.get('media'):
-    body+=hearing_media(item,lang)
+    body+=hearing_links(item,lang)
    body+=''.join('<p>'+esc(p)+'</p>' for p in paras)
    for s in item.get('sections',[]):
     body+='<section><h2>'+esc(s['heading'][lang])+'</h2>'+''.join('<p>'+esc(v)+'</p>' for v in s['paragraphs'][lang])+'</section>'
@@ -92,12 +92,13 @@ for lang in ['pt','en']:
    else:
     body+=f'<div class="source-box"><strong>{tx(lang,"Fonte","Source")}: {esc(item["sourceLabel"])}</strong><p><a href="{esc(item["sourceUrl"])}">{tx(lang,"Abrir documento ou página de origem","Open source document or page")} ↗</a></p><span>{tx(lang,"Referência conferida em: ","Source checked on: ")+esc(item.get("reviewedAt",item.get("date","2026-10-17")))}</span></div>'
    if item.get('relatedSources'):
-    body+='<section><h2>'+tx(lang,'Documentos e cobertura','Documents and coverage')+'</h2><ul>'+''.join('<li><a href="'+esc(s.get('urlByLanguage',{}).get(lang,s['url']))+'">'+esc(s['label'][lang])+'</a></li>' for s in item['relatedSources'])+'</ul></section>'
+    body+='<section><h2>'+tx(lang,'Documentos e cobertura','Documents and coverage')+'</h2><ul>'+''.join('<li><a href="'+esc(s.get('urlByLanguage',{}).get(lang,s['url']))+'">'+esc(s['label'][lang])+'</a></li>' for s in item['relatedSources'] if not item.get('media') or s['url'] not in (item['videoUrl'],item['clipUrl'],item['press']['url']))+'</ul></section>'
    if item.get('newsArticle'):
     body+='<div class="share-story"><button class="button light" type="button" data-share-story>'+tx(lang,'Compartilhar esta cobertura','Share this coverage')+'</button><p data-share-status role="status"></p></div>'
+   if item.get('media'): body+=hearing_media(item,lang)
    body+='</article></div></main>'
    save(detail(kind,item,lang),title,summary,body,parent,lang,detail(kind,item,'en' if lang=='pt' else 'pt'))
-   index[lang].append({'title':title,'description':summary,'text':' '.join(paras+item.get('agenda',{}).get(lang,[])+[v for s in item.get('sections',[]) for v in s['paragraphs'][lang]]),'url':detail(kind,item,lang)})
+   index[lang].append({'title':title,'description':summary,'text':' '.join(paras+([item['media']['description'][lang]] if item.get('media') else [])+item.get('agenda',{}).get(lang,[])+[v for s in item.get('sections',[]) for v in s['paragraphs'][lang]]),'url':detail(kind,item,lang)})
  title=tx(lang,'Mapa do site','Site map');body='<main id="main">'+heading(lang,title,tx(lang,'Navegação','Navigation'),tx(lang,'Todas as páginas do portal em um só lugar.','All portal pages in one place.'))+'<section class="section"><div class="wrap"><ul class="sitemap-list">'+''.join('<li>'+link(id,lang)+'</li>' for id in pages)+'</ul></div></section></main>'
  save(href('sitemap',lang),title,title,body,'sitemap',lang)
  title=tx(lang,'Buscar no portal','Search the portal');payload=json.dumps(index[lang],ensure_ascii=False).replace('</','<\\/')

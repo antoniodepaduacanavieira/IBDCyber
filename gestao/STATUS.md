@@ -85,3 +85,9 @@ Player nativo na página inicial e na notícia em PT e EN. Arquivo institucional
 Fonte de 14/12 sobre as propostas em discussão https://www12.senado.leg.br/noticias/materias/2026/12/14/debatedores-pedem-agencia-para-coordenar-defesa-contra-ataques-digitais
 
 150 páginas HTML verificadas e reconstrução limpa idêntica. Teste gestao/auditorias/video-2026-12-15.cjs em Edge com 16 combinações de página, idioma, largura (375 e 1440), HTTP local e arquivo direto. Reprodução, capa, links e largura aprovados. Inspeção visual desktop e celular. ZIP íntegro com vídeo conferido byte a byte em entregas/IBDCyber-portal-20261215T225736315297Z.zip. Upload na HostGator e divulgação nas redes pendentes.
+
+## Revisão editorial de 15/12/2026 | Cobertura da CCT
+
+Esta versão substitui a anterior. Capa em PT e EN centrada na audiência, sem player individual. Na matéria, gravação completa e Agência Senado em destaque. Participação do IBDCyber com identificação do diretor-presidente e player no final. Prévia social com mesa da CCT, quadro da TV Senado extraído do vídeo fornecido. Referências ao cargo revistas nas páginas institucionais.
+
+150 HTMLs verificados, reconstrução idêntica, ZIP íntegro. Conferência em Edge com 375 e 1440 px, PT e EN, via HTTP e abertura direta, incluindo ordem das seções e reprodução. Inspeção visual da faixa e da seção final. Pacote para a HostGator em entregas/IBDCyber-portal-20261215T233150397847Z.zip. Upload pendente.

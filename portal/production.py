@@ -52,13 +52,13 @@ def enhance(directory, root):
             schema = {'@context':'https://schema.org','@type':'NewsArticle','headline':item['title'][lang],'description':item['summary'][lang],'inLanguage':'pt-BR' if lang=='pt' else 'en','datePublished':item['publishedAt'],'dateModified':item['reviewedAt'],'mainEntityOfPage':canonical,'author':{'@type':'Organization','name':'IBDCyber'},'publisher':{'@type':'Organization','name':'Instituto Brasileiro de Defesa Cibernética'},'citation':[item['sourceUrl']]+[s['url'] for s in item.get('relatedSources',[])]}
             if item.get('media'):
                 media = item['media']
-                cover = base + media['poster']
-                alt = html.escape(media['title'][lang], quote=True)
+                cover = base + media['cover']
+                alt = html.escape(media['coverAlt'][lang], quote=True)
                 meta = meta.replace('content="summary"', 'content="summary_large_image"')
                 meta += f'<meta property="og:image" content="{cover}"><meta property="og:image:alt" content="{alt}"><meta name="twitter:image" content="{cover}"><meta name="twitter:image:alt" content="{alt}">'
                 schema['image'] = cover
-                schema['video'] = {'@type':'VideoObject','name':media['title'][lang],'description':item['summary'][lang],
-                    'thumbnailUrl':cover,'contentUrl':base + media['video'],'duration':media['duration'],
+                schema['video'] = {'@type':'VideoObject','name':media['title'][lang],'description':media['description'][lang],
+                    'thumbnailUrl':base + media['poster'],'contentUrl':base + media['video'],'duration':media['duration'],
                     'inLanguage':'pt-BR','uploadDate':media['uploadedAt']}
             text = text.replace('</head>', meta+'<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('</','<\\/')+'</script></head>')
         text = re.sub(r'(<link rel="alternate" hreflang="[^"]+" href=")([^"]+)',
