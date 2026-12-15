@@ -1,6 +1,6 @@
 import json,html,re,shutil
 from portable import make_portable
-from redesign import render_home
+from redesign import render_home, hearing_media
 from journeys import pathways, timeline, agenda_groups
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent; DIST=ROOT/'dist'
@@ -81,8 +81,8 @@ for lang in ['pt','en']:
    body='<main id="main">'+heading(lang,title,label,summary,parent)+'<div class="wrap article-layout"><aside class="side-nav">'+link(parent,lang,tx(lang,'Voltar à listagem','Back to listing'))+'</aside><article class="body-content">'
    img='rsa' if 'rsa' in item['id'].lower() else 'mission' if 'miss' in item['id'].lower() else None
    if img:body+=f'<figure><img src="/assets/{img}.png" alt="{esc(title)}"><figcaption>{tx(lang,"Registro da apresentação institucional do IBDCyber.","Image from the IBDCyber institutional presentation.")}</figcaption></figure>'
-   if item.get('videoUrl'):
-    body+='<section class="debate-watch"><p class="eyebrow">'+tx(lang,'Audiência realizada · 09/12/2026','Completed hearing · 9 December 2026')+'</p><h2>'+tx(lang,'Assista e compartilhe o debate','Watch and share the debate')+'</h2><div class="buttons"><a class="button" href="'+esc(item['videoUrl'])+'">'+tx(lang,'Assistir à gravação completa','Watch the full recording')+' ↗</a><a class="text-link" href="'+esc(item['clipUrl'])+'">'+tx(lang,'Ver a participação de Diego','Watch Diego’s contribution')+' ↗</a></div></section>'
+   if item.get('media'):
+    body+=hearing_media(item,lang)
    body+=''.join('<p>'+esc(p)+'</p>' for p in paras)
    for s in item.get('sections',[]):
     body+='<section><h2>'+esc(s['heading'][lang])+'</h2>'+''.join('<p>'+esc(v)+'</p>' for v in s['paragraphs'][lang])+'</section>'

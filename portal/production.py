@@ -50,6 +50,16 @@ def enhance(directory, root):
             description = html.escape(item['summary'][lang], quote=True)
             meta = f'<meta property="og:type" content="article"><meta property="og:title" content="{title}"><meta property="og:description" content="{description}"><meta property="og:url" content="{canonical}"><meta property="og:site_name" content="IBDCyber"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{title}"><meta name="twitter:description" content="{description}">'
             schema = {'@context':'https://schema.org','@type':'NewsArticle','headline':item['title'][lang],'description':item['summary'][lang],'inLanguage':'pt-BR' if lang=='pt' else 'en','datePublished':item['publishedAt'],'dateModified':item['reviewedAt'],'mainEntityOfPage':canonical,'author':{'@type':'Organization','name':'IBDCyber'},'publisher':{'@type':'Organization','name':'Instituto Brasileiro de Defesa Cibernética'},'citation':[item['sourceUrl']]+[s['url'] for s in item.get('relatedSources',[])]}
+            if item.get('media'):
+                media = item['media']
+                cover = base + media['poster']
+                alt = html.escape(media['title'][lang], quote=True)
+                meta = meta.replace('content="summary"', 'content="summary_large_image"')
+                meta += f'<meta property="og:image" content="{cover}"><meta property="og:image:alt" content="{alt}"><meta name="twitter:image" content="{cover}"><meta name="twitter:image:alt" content="{alt}">'
+                schema['image'] = cover
+                schema['video'] = {'@type':'VideoObject','name':media['title'][lang],'description':item['summary'][lang],
+                    'thumbnailUrl':cover,'contentUrl':base + media['video'],'duration':media['duration'],
+                    'inLanguage':'pt-BR','uploadDate':media['uploadedAt']}
             text = text.replace('</head>', meta+'<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('</','<\\/')+'</script></head>')
         text = re.sub(r'(<link rel="alternate" hreflang="[^"]+" href=")([^"]+)',
                       lambda m: m[1] + urljoin(canonical, m[2]), text)

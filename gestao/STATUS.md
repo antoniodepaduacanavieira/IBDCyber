@@ -77,3 +77,11 @@ O responsável confirmou que Diego continua diretor-presidente. Não reproduzida
 Validação: 150 HTMLs; links e e-mail bilíngue; ausência de travessões; reconstrução limpa idêntica; integridade ZIP. Testes desktop/celular em 16 combinações sem transbordamento, axe em oito páginas sem violações das regras selecionadas, troca PT/EN e alternativa de compartilhamento verificadas. Inspeção visual realizada. Não atribuída nova nota global. Evidências em gestao/auditorias/debate-2026-12-11.json.
 
 ZIP: entregas/IBDCyber-portal-20261211T212643620192Z.zip. Site de produção ainda depende do upload na HostGator; código sincronizado ao GitHub não substitui publicação. Fontes: https://legis.senado.leg.br/atividade/comissoes/comissao/1363/reuniao/15137 e https://www25.senado.leg.br/web/atividade/notas-taquigraficas/-/notas/r/15137.
+
+## Entrega de 15/12/2026 | Vídeo de Diego e repercussão da CCT
+
+Player nativo na página inicial e na notícia em PT e EN. Arquivo institucional fornecido, com imagens da TV Senado, convertido para H.264/AAC 720p com início rápido, duração 132,7 s, legendas em português e Libras incorporadas. Capa extraída do vídeo. Áudio original em português nas duas versões. Gravação completa da TV Senado preservada. Imagem social e VideoObject na notícia. Novos textos de divulgação em gestao/DIVULGACAO-DEBATE-2026-12-09.md.
+
+Fonte de 14/12 sobre as propostas em discussão https://www12.senado.leg.br/noticias/materias/2026/12/14/debatedores-pedem-agencia-para-coordenar-defesa-contra-ataques-digitais
+
+150 páginas HTML verificadas e reconstrução limpa idêntica. Teste gestao/auditorias/video-2026-12-15.cjs em Edge com 16 combinações de página, idioma, largura (375 e 1440), HTTP local e arquivo direto. Reprodução, capa, links e largura aprovados. Inspeção visual desktop e celular. ZIP íntegro com vídeo conferido byte a byte em entregas/IBDCyber-portal-20261215T225736315297Z.zip. Upload na HostGator e divulgação nas redes pendentes.

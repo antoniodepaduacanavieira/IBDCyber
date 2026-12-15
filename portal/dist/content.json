@@ -2875,11 +2875,11 @@
         "en": "Senate committee debates AI and cybersecurity implications"
       },
       "summary": {
-        "pt": "Audiência realizada em 9 de dezembro de 2026 reuniu Parlamento, governo e setor privado. Assista ao debate e à participação de Diego de Araújo.",
-        "en": "The hearing held on 9 December 2026 brought together Parliament, government and industry. Watch the debate and Diego de Araújo’s contribution."
+        "pt": "Diego de Araújo, diretor-presidente do IBDCyber, levou à comissão do Senado o debate sobre a transição para a criptografia pós-quântica.",
+        "en": "Diego de Araújo, president of IBDCyber, asked senators to consider the transition to post-quantum cryptography."
       },
       "date": "2026-12-09",
-      "reviewedAt": "2026-12-11",
+      "reviewedAt": "2026-12-15",
       "publishedAt": "2026-12-11",
       "displayDate": {
         "pt": "9 de dezembro de 2026",
@@ -2913,12 +2913,28 @@
           },
           "paragraphs": {
             "pt": [
-              "Nas notas da sessão, Jorge Seif menciona o Instituto Brasileiro de Defesa Cibernética como apoio à Frente Parlamentar. O registro evidencia a presença do Instituto no debate sobre políticas públicas de segurança cibernética.",
-              "Diego de Araújo, diretor-presidente do IBDCyber e identificado pelo Senado como secretário-executivo da Frente, também participou. Em sua intervenção, chamou atenção para a transição à criptografia pós-quântica. O trecho está disponível no acervo audiovisual do Senado."
+              "O senador Jorge Seif convidou Diego de Araújo para compor a mesa e agradeceu sua colaboração em missões internacionais. Diego, diretor-presidente do IBDCyber, participou na condição de secretário-executivo da Frente Parlamentar de Apoio à Cibersegurança e à Defesa Cibernética. Na mesma audiência, Seif citou o apoio do Instituto à Frente.",
+              "A intervenção de Diego trouxe ao Senado uma questão de planejamento. Como proteger informações que precisam continuar sigilosas por décadas, se computadores quânticos puderem, no futuro, romper parte da criptografia usada hoje? A troca de algoritmos exige tempo, sobretudo quando muitos órgãos dependem dos mesmos sistemas."
             ],
             "en": [
-              "In the session transcript, Jorge Seif describes Instituto Brasileiro de Defesa Cibernética as supporting the parliamentary front. The record documents the Institute’s presence in the cybersecurity policy debate.",
-              "Diego de Araújo, IBDCyber’s president and identified by the Senate as the front’s executive secretary, also took part. His contribution highlighted the transition to post-quantum cryptography. The excerpt is available in the Senate’s audiovisual archive."
+              "Senator Jorge Seif invited Diego de Araújo to join the panel and thanked him for his work on international missions. Diego, president of IBDCyber, took part as executive secretary of the parliamentary front for cybersecurity and cyber defence. Seif also acknowledged the Institute’s support for the front.",
+              "Diego’s remarks raised a planning question for lawmakers. How can institutions protect records that must remain confidential for decades if future quantum computers can break some of today’s encryption? Changing algorithms takes time, particularly when many agencies rely on the same systems."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "pt": "Quem deve coordenar a defesa digital do país?",
+            "en": "Who should coordinate Brazil’s cyber defence?"
+          },
+          "paragraphs": {
+            "pt": [
+              "Em reportagem de 14 de dezembro, a Agência Senado relata que representantes do setor privado e do Comitê Nacional de Cibersegurança defenderam a criação de uma agência nacional. Outra proposta foi ampliar as atribuições da Anatel até que o novo órgão entre em funcionamento.",
+              "As propostas fazem parte do debate sobre o Marco Legal da Cibersegurança (PL 4.752/2025). A audiência teve caráter consultivo. A criação da agência dependeria de decisão legislativa."
+            ],
+            "en": [
+              "On 14 December, Agência Senado reported that representatives of industry and the National Cybersecurity Committee had called for a national agency. Speakers also suggested giving Anatel, Brazil’s telecommunications regulator, broader responsibilities in the interim.",
+              "The proposals are part of the discussion of Brazil’s cybersecurity framework bill (PL 4.752/2025). The hearing was consultative. Creating the agency would require legislation."
             ]
           }
         },
@@ -2940,6 +2956,13 @@
         }
       ],
       "relatedSources": [
+        {
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/14/debatedores-pedem-agencia-para-coordenar-defesa-contra-ataques-digitais",
+          "label": {
+            "pt": "Debatedores pedem agência para coordenar defesa contra ataques digitais",
+            "en": "Speakers call for a national agency to coordinate Brazil’s cyber defence"
+          }
+        },
         {
           "label": {
             "pt": "Gravação completa na TV Senado",
@@ -2982,7 +3005,24 @@
           },
           "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/56084d77-8662-4f7e-a48e-a2d16051249f"
         }
-      ]
+      ],
+      "media": {
+        "video": "assets/diego-cct-2026.mp4",
+        "poster": "assets/diego-cct-2026.jpg",
+        "title": {
+          "pt": "Diego de Araújo na audiência do Senado",
+          "en": "Diego de Araújo at the Senate hearing"
+        },
+        "duration": "PT2M12.7S",
+        "uploadedAt": "2026-12-15"
+      },
+      "press": {
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/12/14/debatedores-pedem-agencia-para-coordenar-defesa-contra-ataques-digitais",
+        "label": {
+          "pt": "Debatedores pedem agência para coordenar defesa contra ataques digitais",
+          "en": "Speakers call for a national agency to coordinate Brazil’s cyber defence"
+        }
+      }
     }
   ],
   "carousel": {

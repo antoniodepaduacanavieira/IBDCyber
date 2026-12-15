@@ -21,7 +21,7 @@ def make_portable(directory):
         page = path.relative_to(directory).as_posix()
         text = path.read_text(encoding='utf-8')
         text = re.sub(
-            r'\b(href|src|action)=("|\')([^"\']*)\2',
+            r'\b(href|src|poster|action)=("|\')([^"\']*)\2',
             lambda m: f'{m[1]}={m[2]}{relative_url(m[3], page)}{m[2]}', text)
         text = re.sub(r'(content="0;url=)([^"\s]+)',
                       lambda m: m[1] + relative_url(m[2], page), text)
