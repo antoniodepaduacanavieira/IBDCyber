@@ -121,3 +121,5 @@ Nove atividades em PT e EN, com datas, resumos, fontes e acesso aos vídeos da C
 16/12/2026. Correção dos vídeos da CCT em telas móveis. Reprodução com CSS antigo em 434 px de largura, antes com vídeos de 1280 px e depois com 386 px. Testes locais antes do envio e em produção em Edge emulado, PT e EN, de 320 a 1440 px incluindo 844 x 390. Publicação 49725369370 concluída. ZIP entregas/IBDCyber-portal-20261216T051940668343Z.zip.
 
 16/12/2026. Revisão móvel geral publicada e verificada em PT e EN. Execução 49726816946, 152 arquivos com backup. Resultados e limites em gestao/auditorias/mobile-2026-12-16.md. ZIP entregas/IBDCyber-portal-20261216T053041981907Z.zip.
+
+16/12/2026. Revisão desktop publicada em PT e EN. Execução 49738398962 concluída, testes repetidos no domínio público. Relatório em gestao/auditorias/desktop-2026-12-16.md. Pacote entregas/IBDCyber-portal-20261216T065140859429Z.zip.
