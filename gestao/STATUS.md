@@ -95,3 +95,7 @@ Esta versão substitui a anterior. Capa em PT e EN centrada na audiência, sem p
 ## Publicação confirmada em 15/12/2026
 
 Versão IBDCyber-portal-20261215T233150397847Z.zip publicada na HostGator. Os 18 arquivos alterados foram conferidos byte a byte via HTTPS. Capas PT e EN também validadas com www. MP4 com resposta parcial HTTP 206. Cópia local dos arquivos substituídos. Esta publicação resolve a pendência de upload da revisão editorial acima.
+
+## Publicação na nuvem em 15/12/2026
+
+Fluxo Publicar na HostGator configurado para a master e testado em produção. A [execução 49688648717](https://github.com/antoniodepaduacanavieira/IBDCyber/actions/runs/49688648717) publicou as duas páginas iniciais com finais de linha do Git e confirmou o conteúdo por HTTPS. Conferência adicional de www nos dois idiomas aprovada. O procedimento em CONTINUIDADE.md substitui a rotina local de envio. O ZIP continua disponível no fluxo de validação.

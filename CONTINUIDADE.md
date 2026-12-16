@@ -63,3 +63,14 @@ Referências oficiais consultadas em 14/11/2026:
 
 - https://learn.chatgpt.com/docs/environments/cloud-environments
 - https://help.openai.com/en/articles/20001545-using-codex-cloud
+
+## Publicação em nuvem
+
+O ambiente **IBDCyber - Presença digital** acompanha a branch master. Para publicar de qualquer PC, usar a mesma conta no Codex Desktop, escolher Cloud e pedir a conclusão, validação e envio das mudanças do portal à master. Se a sessão entregar uma solicitação de integração, a publicação começa quando as mudanças entrarem na master. Para prévia, trabalhar em outra branch.
+
+O GitHub Actions executa [Publicar na HostGator](https://github.com/antoniodepaduacanavieira/IBDCyber/actions/workflows/hostgator.yml). Também é possível iniciar o fluxo manualmente em master. Conferir a conclusão da etapa FTPS, as páginas nos dois idiomas e o ZIP da rotina de validação. Uma falha de publicação exige análise antes de declarar o site atualizado.
+
+A conta e a senha são segredos do ambiente hostgator-production, restrito à branch master. Para trocar a senha, atualizar FTPS_PASSWORD nas configurações desse ambiente após a troca na hospedagem. Nunca incluir o valor no código, chat, arquivos do projeto ou logs. Acesso de escrita na master permite modificar a rotina, portanto limitar essa permissão a responsáveis de confiança.
+
+A rotina confere a pasta pública, salva cópias dos arquivos substituídos fora da raiz pública e verifica por HTTPS os arquivos publicados. Mantém no servidor os arquivos retirados do projeto. Se houver divergência em arquivo que seria substituído, reconciliar as versões antes de repetir o fluxo. Para retornar à versão anterior, reverter a mudança no Git, validar e enviar a reversão. Conferir periodicamente o espaço dos backups na hospedagem.
+
