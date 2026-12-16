@@ -2942,7 +2942,6 @@
       "featured": true,
       "newsArticle": true,
       "videoUrl": "https://www.youtube.com/watch?v=awPkkn38wXU",
-      "clipUrl": "https://www12.senado.leg.br/portalcedoc/pcedoc/2026/20261209/20261209132103_2103676.MP4",
       "body": {
         "pt": [
           "A pedido do senador Jorge Seif (PL-SC), a comissão ouviu especialistas sobre os riscos de agentes autônomos e o avanço dos modelos de IA de fronteira. A disputa tecnológica entre Estados Unidos e China também entrou em pauta. A audiência atendeu aos requerimentos 102 e 103/2026.",
@@ -3001,13 +3000,6 @@
             "en": "Full recording from TV Senado"
           },
           "url": "https://www.youtube.com/watch?v=awPkkn38wXU"
-        },
-        {
-          "label": {
-            "pt": "Trecho no acervo da TV Senado",
-            "en": "Excerpt in the TV Senado archive"
-          },
-          "url": "https://www12.senado.leg.br/portalcedoc/pcedoc/2026/20261209/20261209132103_2103676.MP4"
         },
         {
           "label": {

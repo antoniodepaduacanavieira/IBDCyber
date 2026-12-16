@@ -139,7 +139,7 @@ for lang in ['pt','en']:
    else:
     body+=f'<div class="source-box"><strong>{tx(lang,"Fonte","Source")}: {esc(item["sourceLabel"])}</strong><p><a href="{esc(item["sourceUrl"])}">{tx(lang,"Abrir documento ou página de origem","Open source document or page")} ↗</a></p><span>{tx(lang,"Referência conferida em: ","Source checked on: ")+esc(item.get("reviewedAt",item.get("date","2026-10-17")))}</span></div>'
    if item.get('relatedSources'):
-    body+='<section><h2>'+tx(lang,'Documentos e cobertura','Documents and coverage')+'</h2><ul>'+''.join('<li><a href="'+esc(s.get('urlByLanguage',{}).get(lang,s['url']))+'">'+esc(s['label'][lang])+'</a></li>' for s in item['relatedSources'] if not item.get('media') or s['url'] not in (item['videoUrl'],item['clipUrl'],item['press']['url']))+'</ul></section>'
+    body+='<section><h2>'+tx(lang,'Documentos e cobertura','Documents and coverage')+'</h2><ul>'+''.join('<li><a href="'+esc(s.get('urlByLanguage',{}).get(lang,s['url']))+'">'+esc(s['label'][lang])+'</a></li>' for s in item['relatedSources'] if not item.get('media') or s['url'] not in (item['videoUrl'],item['press']['url']))+'</ul></section>'
    if item.get('newsArticle'):
     body+='<div class="share-story"><button class="button light" type="button" data-share-story>'+tx(lang,'Compartilhar esta cobertura','Share this coverage')+'</button><p data-share-status role="status"></p></div>'
    body+='</article></div>'

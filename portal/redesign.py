@@ -52,5 +52,5 @@ def hearing_media(item,lang):
     <p>{t('Os três vídeos têm áudio e legendas em português e interpretação em Libras.','All three videos include Portuguese audio and captions, with Brazilian Sign Language interpretation.')}</p>
     <div class="cct-gallery">{''.join(film(m) for m in [*item['edits'],item['media']])}</div>
     <div class="cct-note"><p>{escape(item['media']['description'][lang])}</p>
-    <a href="{escape(item['clipUrl'])}">{t('Trecho no acervo da TV Senado','Excerpt in the TV Senado archive')} ↗</a></div>
+    <a href="{escape(item['videoUrl'])}">{t('Trecho no acervo da TV Senado','Excerpt in the TV Senado archive')} ↗</a></div>
     </div></section>'''
