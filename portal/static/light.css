@@ -245,3 +245,72 @@ body{background:#fffefa;color:var(--ink);font-size:18px}
 .proposal-example strong{color:#133b4b;font-size:16px}
 .body-content .proposal-example p{margin:8px 0 0;font-size:17px;line-height:1.6}
 @media(max-width:850px){.cooperation-options>div{grid-template-columns:1fr;gap:8px;padding:18px 0}.proposal-example{padding:16px}}
+
+/* Mobile navigation, reading and touch targets */
+@media(max-width:980px){
+ .site-header .utility{padding-block:2px;gap:8px;min-height:48px;font-size:13px}
+ .site-header .utility>span{font-size:12px;line-height:1.4;max-width:unset;letter-spacing:0}
+ .site-header .lang{gap:0;flex-shrink:0}
+ .site-header .lang a,.header-actions .search-link,.site-header .menu-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}
+ .site-header .lang a{font-size:14px;padding:0 7px;border:0}
+ .site-header .lang a[aria-current]{box-shadow:inset 0 -2px #d4b479}
+ .site-header .lang .location{margin-right:10px;font-size:13px}
+ .site-header .header-main{height:auto;min-height:0;padding-block:10px;row-gap:8px}
+ .site-header .brand{height:auto}
+ .site-header .brand img{height:auto;max-width:100%}
+ .site-header .menu-toggle{font-size:16px}
+ .site-header .nav.open{display:grid;grid-template-columns:1fr;gap:0;padding:0 0 4px;border:0}
+ .site-header .nav.open a{display:flex;align-items:center;min-height:48px;padding:9px 0;font-size:17px;line-height:1.35}
+ .site-header .menu-toggle[aria-expanded=true]::before{content:"×";font-size:23px;line-height:1;height:auto;border:0}
+ .site-header a:focus-visible,.site-header button:focus-visible{outline:2px solid #e0c98d;outline-offset:2px}
+ .page-heading h1{overflow-wrap:anywhere;hyphens:auto;font-size:clamp(30px,6.5vw,48px);line-height:1.12}
+ .page-heading .breadcrumb,.page-heading .breadcrumb a,.mini-label,.hearing-spotlight .mini-label,.masthead-title .eyebrow,.eyebrow,.side-nav h2,.resource .tag,.resource-meta dt,.resource-meta dd,.timeline-status,.source-box,.body-content .source-box,.body-content figcaption,.footer-bottom,.footer-bottom a,.site-footer .footer-top h2,.panel-label,.panel-foot span,.principles span{font-size:14px;line-height:1.5}
+ .page-heading .breadcrumb,.body-content,.article-layout>*,.resource,.areas,.area>div,.small-grid>*,.source-box,.footer-bottom,.content-grid>*,.contact-email{min-width:0;overflow-wrap:anywhere}
+ .side-nav a,.site-footer .footer-top a,.footer-bottom a,.source-box a,.cct-note a,.breadcrumb a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;white-space:normal}
+ .body-content .source-box a,.side-nav a,footer a{font-size:16px}
+ .body-content figure img,.body-content img,.resource img{max-width:100%;height:auto;object-fit:contain}
+ .filters label,.filter-count,.event-calendar .filter-count{font-size:15px}
+ main input[type=search],main select,main .filters input,main .filters select,main textarea{font-size:16px;min-height:46px;min-width:0;max-width:100%}
+ .filters button,.button,.text-link{min-height:44px}
+ .hearing-spotlight p,.practice-section .area p,.area p,.resource>p:not(.tag),.agenda-item p,.front-copy p:not(.eyebrow),.cta-band p,.pathways p:not(.eyebrow),.site-footer .footer-top p{font-size:16px;line-height:1.55}
+ .photo-carousel .carousel-controls button,.photo-carousel .carousel-controls .carousel-toggle{width:44px;height:44px;min-width:44px;min-height:44px;background:#edf3f4;border-radius:50%}
+ .photo-carousel .carousel-counter{font-size:14px}
+ .photo-carousel .carousel-arrows{gap:10px}
+ .masthead-media.photo-carousel .carousel-slide figcaption p,.masthead-media.photo-carousel .portrait-slide figcaption p{font-size:16px;line-height:1.5}
+ .masthead-media.photo-carousel .carousel-slide .carousel-image img{object-fit:contain;max-width:100%;max-height:min(60svh,360px)}
+ .masthead-media.photo-carousel .portrait-slide:not([hidden]){min-width:0;gap:12px}
+ .photo-carousel .carousel-slide figcaption{overflow-wrap:anywhere;min-width:0}
+}
+@media(min-width:560px) and (max-width:980px){
+ .site-header .nav.open{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}
+}
+@media(max-height:480px) and (min-width:560px) and (max-width:980px){
+ .site-header .brand img{width:96px}
+ .site-header .header-main{padding-block:4px;row-gap:4px}
+ .site-header .nav.open a{min-height:44px;padding-block:6px;font-size:16px}
+}
+@media(max-width:600px){
+ .site-header .header-actions{gap:6px}
+ .site-header .search-link{font-size:0;gap:0}
+ .site-header .brand img{width:clamp(104px,31vw,124px)}
+ .site-header .menu-toggle{padding-inline:10px}
+ .body-content p,.body-content li{font-size:17px;line-height:1.6}
+ .page-heading .lead{font-size:18px;line-height:1.5}
+ .page-heading .breadcrumb{margin-bottom:12px}
+ .page-heading{padding-block:24px}
+ .site-header .utility>span{max-width:250px}
+}
+
+@media(max-width:980px){
+ .site-footer .footer-top a{display:flex;width:fit-content;font-size:16px;margin:2px 0}
+ .contact-primary a.contact-email,.body-content li>a:only-child,.resource h3 a,.agenda-entry h3 a,.search-results h2 a{display:block;min-height:44px;align-content:center;overflow-wrap:anywhere}
+ .body-content li:has(>a:only-child){margin-block:2px}
+ .site-header .brand span,.site-header .lang .location{font-size:14px}
+ .resource-meta dd{font-size:16px}
+ .page-heading .breadcrumb a{min-width:44px}
+ .site-header .utility>span{font-size:13px}
+ .site-header .lang a[aria-current]{box-shadow:inset 0 -2px #d4b479}
+}
+@media(max-width:980px){
+ .legislative-note a,.parliament-timeline h3 a{display:block;min-height:44px;align-content:center}
+}

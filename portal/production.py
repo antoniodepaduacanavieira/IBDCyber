@@ -19,6 +19,11 @@ def enhance(directory, root):
     css = re.sub(r'\s+', ' ', css).strip()
     (directory / 'portal.css').write_text(css, encoding='utf-8')
     images = json.loads((root / 'source/images.json').read_text(encoding='utf-8'))
+    version = hashlib.sha256(css.encode()).hexdigest()[:12]
+    js_version = hashlib.sha256((directory / 'site.js').read_bytes()).hexdigest()[:12]
+    error_page = directory / '404.html'
+    if error_page.exists():
+        error_page.write_text(re.sub(r'<link rel="stylesheet" href="[^"]+">', '', error_page.read_text(encoding='utf-8')).replace('</head>', '<style>'+css+'</style></head>'), encoding='utf-8')
     for page in sorted(directory.rglob('index.html')):
         relative = page.relative_to(directory).as_posix()
         canonical = base + relative
@@ -27,10 +32,10 @@ def enhance(directory, root):
         # Inline the modest homepage stylesheet to avoid render-blocking requests.
         # Internal pages share one cached bundle with the same cascade.
         replacement = '<style>' + css + '</style>' if relative in ('pt/index.html', 'en/index.html') else '<link rel="stylesheet" href="' + posixpath.relpath('portal.css', posixpath.dirname(relative) or '.') + '">'
+        replacement = replacement.replace('portal.css"', f'portal.css?v={version}"')
+        text = text.replace('site.js"', f'site.js?v={js_version}"')
         if 'class="cct-gallery"' in text:
             # Keep the full frame visible even if a phone still holds the pre-gallery CSS.
-            version = hashlib.sha256(css.encode()).hexdigest()[:12]
-            replacement = replacement.replace('portal.css"', f'portal.css?v={version}"')
             replacement += """<style>
 @media(max-width:925px){
  .cct-media .cct-gallery{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
