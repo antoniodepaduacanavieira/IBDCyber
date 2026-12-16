@@ -224,3 +224,15 @@ body{background:#fffefa;color:var(--ink);font-size:18px}
 .agenda-toggle:after{content:'+';margin-left:14px}.agenda-toggle[aria-expanded=true]:after{content:'−'}
 .agenda-toggle[aria-expanded=true]{margin-bottom:14px}
 @media(max-width:850px){.calendar-page .page-heading{padding:18px 0}.event-calendar{padding-top:18px}.event-calendar .agenda-group{margin-top:12px}.event-calendar .filter-count{margin:10px 0}.calendar-page .lead{font-size:17px}}
+
+.work-records{border-left:3px solid #a7894a;background:#edf4f4;margin:22px 0}
+.body-content .work-records a{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;padding:16px 20px;color:#10374a;text-decoration:none;font-weight:600;line-height:1.45}
+.work-records a+a{border-top:1px solid #c2d2d6}
+.work-records time{font-size:15px;color:#675125;font-variant-numeric:tabular-nums}
+.work-topics{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px}
+.body-content .work-topics a{border-top:1px solid #bdcccf;padding:18px 0 4px;text-decoration:none}
+.body-content .work-topics h3{color:#10374a;font-size:21px;margin:0 0 10px;line-height:1.3}
+.body-content .work-topics p{margin:0;font-size:17px;line-height:1.55;color:#344f59}
+.work-records a:hover span:first-of-type,.work-topics a:hover h3{text-decoration:underline;text-underline-offset:4px}
+.body-content .work-email{font-weight:600;overflow-wrap:anywhere;color:#104c60;display:inline-block;padding:10px 0;text-decoration:underline}
+@media(max-width:740px){.work-topics{grid-template-columns:1fr}.body-content .work-records a{gap:10px;padding:14px;font-size:16px}}

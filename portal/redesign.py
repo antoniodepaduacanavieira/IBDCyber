@@ -1,6 +1,6 @@
 from html import escape
 
-def render_home(lang,pages,data,tx,link,button,event,resource,areas):
+def render_home(lang,pages,data,tx,link,button,event,resource):
  t=lambda a,b:tx(lang,a,b)
  def url(key):return '/'+lang+'/'+pages[key]['slug'][lang].strip('/')+'/'
  icons=['<path d="M4 10 16 4l12 6M6 12h20M8 12v13m8-13v13m8-13v13M4 28h24"/>','<path d="M7 5h13l5 5v17H7zM20 5v6h5M11 16h10m-10 5h7"/>','<path d="m3 12 13-7 13 7-13 7zM8 16v8c5 4 11 4 16 0v-8m5-4v12"/>','<circle cx="16" cy="9" r="4"/><path d="M8 27v-5a8 8 0 0 1 16 0v5M3 24v-4a6 6 0 0 1 4-6m22 10v-4a6 6 0 0 0-4-6"/>']

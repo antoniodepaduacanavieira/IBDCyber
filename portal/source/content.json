@@ -241,61 +241,127 @@
       },
       "pt": {
         "title": "Atuação e serviços",
-        "eyebrow": "Áreas de interesse",
-        "description": "Políticas públicas, estudos, formação e cooperação: conheça as frentes que organizam a finalidade institucional do IBDCyber.",
-        "intro": "O propósito institucional do IBDCyber reúne contribuição ao debate público, produção de conhecimento, formação e cooperação. Conheça cada frente e o contexto para uma conversa com a equipe.",
+        "eyebrow": "IBDCyber",
+        "description": "Como a rede de relacionamentos do IBDCyber aproxima especialistas e parlamentares no debate sobre cibersegurança no Brasil.",
+        "intro": "O IBDCyber promove o contato entre especialistas em cibersegurança, pesquisadores, gestores e parlamentares.",
         "sections": [
           {
-            "heading": "Do propósito à atividade",
+            "heading": "O valor da rede de relacionamentos",
             "paragraphs": [
-              "As áreas apresentadas neste portal expressam a finalidade descrita pelo Instituto. Os registros da agenda mostram atividades relatadas ou documentadas. A realização de um novo trabalho exige definição de objetivo, participantes, escopo e condições."
+              "Quando uma comissão do Senado discute prazos para uma nova exigência de segurança, faz diferença ouvir quem terá de cumpri-la. Um pesquisador pode explicar o risco. A equipe de um hospital, por exemplo, pode apontar quais sistemas precisam continuar funcionando durante a mudança.",
+              "O valor desses contatos também aparece depois de um encontro. Ao revisar o texto, a assessoria parlamentar pode voltar a consultar a equipe técnica, testar se o prazo é viável e identificar dificuldades antes da votação."
             ]
           },
           {
-            "heading": "Quatro caminhos de atuação",
+            "heading": "Uma questão técnica no Senado",
+            "paragraphs": [
+              "Em 9 de dezembro de 2026, a Comissão de Ciência e Tecnologia do Senado discutiu os efeitos da inteligência artificial na cibersegurança. Entre os temas da audiência estava a proteção de informações que precisam permanecer sigilosas por décadas.",
+              "Diego de Araújo, diretor-presidente do IBDCyber, participou como secretário-executivo da Frente Parlamentar de Apoio à Cibersegurança e à Defesa Cibernética (FPCIBERSEG). Ele chamou a atenção para a necessidade de preparar os sistemas de hoje para a criptografia pós-quântica.",
+              "Ao convidá-lo para a mesa, o senador Jorge Seif agradeceu o trabalho de aproximação com órgãos públicos, governos e organismos internacionais. O senador também mencionou o apoio do Instituto à Frente."
+            ],
+            "records": [
+              {
+                "event": "front-debate-ia-ciberseguranca-2026-12-09",
+                "label": "Audiência da CCT em vídeo e documentos"
+              }
+            ]
+          },
+          {
+            "heading": "Contatos no exterior",
+            "paragraphs": [
+              "Na missão a Pittsburgh e Washington e na RSA Conference, o IBDCyber teve a oportunidade de conhecer outras experiências em segurança digital. O interesse dessas conversas está nos detalhes que raramente aparecem em uma apresentação, como o tempo necessário para implantar uma mudança e os obstáculos encontrados pelas equipes."
+            ],
+            "records": [
+              {
+                "event": "rsa2025",
+                "label": "RSA Conference"
+              },
+              {
+                "event": "mission2024",
+                "label": "Missão a Pittsburgh e Washington, D.C."
+              }
+            ]
+          },
+          {
+            "heading": "Áreas de atuação",
             "paragraphs": [],
-            "items": [
-              "Políticas públicas: discussão de escolhas institucionais e legislativas em cibersegurança.",
-              "Estudos e pesquisa: perguntas, evidências e referências para o debate brasileiro.",
-              "Formação: compreensão do risco digital e preparação para decisões.",
-              "Cooperação: interlocução entre setores e intercâmbio de experiências."
-            ]
+            "areas": {
+              "policy": "Discussão dos efeitos de projetos de lei sobre cidadãos, empresas e órgãos públicos.",
+              "research": "Leitura crítica de estudos e dados sobre riscos digitais no Brasil.",
+              "education": "Formação de quem contrata tecnologia, administra sistemas ou decide sobre investimentos em segurança.",
+              "cooperation": "Troca de experiências entre instituições que enfrentam problemas semelhantes."
+            }
           },
           {
-            "heading": "Apresente uma demanda",
+            "heading": "Proponha uma colaboração",
             "paragraphs": [
-              "Informe o assunto, o público envolvido e a decisão ou dificuldade que motivou o contato. Esses elementos ajudam a equipe a avaliar a pertinência de uma conversa. Este canal recebe contatos institucionais; não atende emergências cibernéticas."
-            ]
+              "Para sugerir um encontro técnico, estudo ou oficina, conte ao IBDCyber qual é a questão e quem seria importante ouvir. A equipe avalia cada convite antes de confirmar a participação.",
+              "O e-mail administrativo não atende emergências cibernéticas."
+            ],
+            "contact": true
           }
         ]
       },
       "en": {
         "title": "Our work and services",
-        "eyebrow": "Areas of interest",
-        "description": "Public policy, research, education and cooperation: explore the four areas of IBDCyber's institutional purpose.",
-        "intro": "IBDCyber's institutional purpose brings together public debate, knowledge, education and cooperation. Explore each area and the context for a conversation with the team.",
+        "eyebrow": "IBDCyber",
+        "description": "How IBDCyber connects cybersecurity professionals and legislators in Brazil, with examples from the Senate and international exchanges.",
+        "intro": "IBDCyber brings cybersecurity practitioners, researchers, public officials and legislators into contact with one another.",
         "sections": [
           {
-            "heading": "From purpose to activity",
+            "heading": "Why professional networks matter",
             "paragraphs": [
-              "The areas presented here reflect the purpose described by the Institute. The activity archive contains reported or documented events. Any new engagement requires agreement on its objectives, participants, scope and conditions."
+              "When a Senate committee considers a deadline for a new security requirement, it helps to hear from the people who would have to meet it. A researcher can explain the risk. A hospital team, for example, can identify which systems have to keep running during the change.",
+              "These relationships remain useful after the meeting. As they revise a bill, legislative staff can consult the same technical team again to check whether a deadline is realistic and identify practical obstacles before a vote."
             ]
           },
           {
-            "heading": "Four areas of work",
+            "heading": "A technical question before the Senate",
+            "paragraphs": [
+              "On 9 December 2026, the Senate’s Science and Technology Committee discussed the impact of AI on cybersecurity. One issue was how to protect information that must remain confidential for decades.",
+              "Diego de Araújo, president of IBDCyber, took part as executive secretary of the parliamentary front for cybersecurity and cyber defence (FPCIBERSEG). He drew attention to the need to prepare today’s systems for post-quantum cryptography.",
+              "Senator Jorge Seif invited him to join the panel and thanked him for his work connecting public agencies, governments and international organisations. The senator also acknowledged the Institute’s support for the front."
+            ],
+            "records": [
+              {
+                "event": "front-debate-ia-ciberseguranca-2026-12-09",
+                "label": "Senate hearing videos and documents"
+              }
+            ]
+          },
+          {
+            "heading": "International connections",
+            "paragraphs": [
+              "The mission to Pittsburgh and Washington and the RSA Conference gave IBDCyber opportunities to learn from cybersecurity professionals abroad. Conversations with peers can bring out details that rarely make it into a presentation, such as how long a change took and what slowed the team down."
+            ],
+            "records": [
+              {
+                "event": "rsa2025",
+                "label": "RSA Conference"
+              },
+              {
+                "event": "mission2024",
+                "label": "Mission to Pittsburgh and Washington, D.C."
+              }
+            ]
+          },
+          {
+            "heading": "Areas of work",
             "paragraphs": [],
-            "items": [
-              "Public policy: institutional and legislative choices in cybersecurity.",
-              "Research: questions, evidence and references for Brazil's policy debate.",
-              "Education: understanding digital risk and preparing for decisions.",
-              "Cooperation: discussion across sectors and exchange of experience."
-            ]
+            "areas": {
+              "policy": "How proposed laws could affect people, businesses and public agencies.",
+              "research": "Critical assessment of studies and data on digital risks in Brazil.",
+              "education": "Training needs for technology buyers, system administrators and security budget holders.",
+              "cooperation": "Exchanges between organisations facing similar problems."
+            }
           },
           {
-            "heading": "Introduce a request",
+            "heading": "Propose a collaboration",
             "paragraphs": [
-              "Describe the subject, the people involved and the decision or difficulty behind your request. This gives the team a basis for considering a conversation. This channel handles institutional enquiries, not cybersecurity emergencies."
-            ]
+              "To propose a technical discussion, study or workshop, tell IBDCyber what you want to explore and whose perspective would be useful. The team reviews each invitation before confirming participation.",
+              "The administrative inbox does not handle cybersecurity emergencies."
+            ],
+            "contact": true
           }
         ]
       }
