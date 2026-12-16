@@ -3,15 +3,22 @@ const assert=require('node:assert/strict');
 (async()=>{
  const b=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true});
  try {
- for(const width of [375,1440]){
-  const p=await b.newPage({viewport:{width,height:950},reducedMotion:'reduce'});
+ for(const width of [320,375,430,768,1024,1440]){
+  const p=await b.newPage({isMobile:width<980,hasTouch:true,viewport:{width,height:width<600?740:950},reducedMotion:'reduce'});
   p.setDefaultTimeout(20000);
   for(const lang of ['pt','en']){
    const root=process.argv[2] || 'https://ibdcyber.org.br/';
    await p.goto(root+lang+'/index.html');
    assert.equal(await p.locator('video').count(),0);
-   await p.locator('.hearing-spotlight a').click();
-   await p.locator('a[href="#videos"]').click();
+   const link=p.getByRole('link',{name:lang==='pt'?'Assista aos vídeos':'Watch the videos',exact:true});
+   assert.ok((await link.boundingBox()).height>=44);
+   assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+   assert.ok((await p.locator('.hearing-actions .text-link').getAttribute('href')).endsWith('/index.html'));
+   if(lang==='pt')await p.locator('.hearing-spotlight').screenshot({path:process.env.TEMP+'/cta'+width+'.jpg'});
+   await link.tap();
+   await p.waitForURL('**/index.html#videos');
+   await p.waitForFunction(()=>{const r=document.querySelector('#videos h2')?.getBoundingClientRect();return r && r.top>=0 && r.bottom<innerHeight});
+   await p.waitForFunction(()=>document.querySelector('video').getBoundingClientRect().top<innerHeight);
    const area=p.locator('main > .cct-media:last-child');
    const films=area.locator('video');
    assert.equal(await films.count(),3);
