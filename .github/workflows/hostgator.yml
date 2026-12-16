@@ -1,0 +1,38 @@
+name: Publicar na HostGator
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'portal/**'
+      - 'ferramentas/hostgator.py'
+      - '.github/workflows/hostgator.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hostgator-production
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    if: github.ref == 'refs/heads/master' && github.repository == 'antoniodepaduacanavieira/IBDCyber'
+    runs-on: ubuntu-latest
+    environment: hostgator-production
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Validar a versão e conferir a saída versionada
+        run: |
+          python3 ferramentas/portal.py build
+          python3 ferramentas/portal.py verify-clean
+          git diff --exit-code --quiet -- portal/dist
+      - name: Publicar por FTPS e conferir por HTTPS
+        env:
+          FTPS_USER: ${{ secrets.FTPS_USER }}
+          FTPS_PASSWORD: ${{ secrets.FTPS_PASSWORD }}
+        run: python3 -I -u ferramentas/hostgator.py
