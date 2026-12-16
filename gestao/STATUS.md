@@ -117,3 +117,5 @@ Nove atividades em PT e EN, com datas, resumos, fontes e acesso aos vídeos da C
 16/12/2026. Atuação e serviços em PT e EN. Rede de relacionamentos, exemplo hipotético de prazo, audiência da CCT, missão aos EUA e RSA Conference. Publicação 49723392696 confirmada. Validação de 150 HTMLs e reconstrução idêntica. Navegação local e pública testada em Edge a 320, 375, 768 e 1440 px. ZIP entregas/IBDCyber-portal-20261216T050636565808Z.zip.
 
 16/12/2026. Cooperação em PT e EN com exemplos de propostas, continuidade do contato e condições para divulgar parcerias. Exemplos ilustrativos. Publicação 49723884017 concluída na HostGator. Validação de 150 HTMLs, reconstrução idêntica e testes locais e públicos em Edge com 320, 375, 768, 900 e 1440 px. ZIP entregas/IBDCyber-portal-20261216T050942465413Z.zip.
+
+16/12/2026. Correção dos vídeos da CCT em telas móveis. Reprodução com CSS antigo em 434 px de largura, antes com vídeos de 1280 px e depois com 386 px. Testes locais antes do envio e em produção em Edge emulado, PT e EN, de 320 a 1440 px incluindo 844 x 390. Publicação 49725369370 concluída. ZIP entregas/IBDCyber-portal-20261216T051940668343Z.zip.
