@@ -109,3 +109,7 @@ Publicação concluída na [execução 49706770316](https://github.com/antoniode
 [Publicação concluída](https://github.com/antoniodepaduacanavieira/IBDCyber/actions/runs/49708338637). Botão bilíngue com destino #videos e link separado para a cobertura. Testes locais e no domínio público com toque emulado no Edge em 320, 375, 430, 768, 1024 e 1440 px, PT e EN. Conferidos posicionamento da galeria, largura, três reproduções e pausa ao trocar de vídeo. Em 390 px, menu móvel testado e axe sem violações nas regras selecionadas nas duas capas e duas matérias. Sem teste em aparelho físico. ZIP completo em entregas/IBDCyber-portal-20261216T031548223400Z.zip.
 
 16/12/2026. Título do vídeo de 40:08 atualizado para Resumo em PT e Highlights em EN. Publicação 49708883274 concluída e páginas públicas conferidas nos dois idiomas. Pacote entregas/IBDCyber-portal-20261216T032018687527Z.zip.
+
+## 16/12/2026 | Agenda por ano
+
+Nove atividades em PT e EN, com datas, resumos, fontes e acesso aos vídeos da CCT. Comunicados preservados sem presumir resultados. [Publicação confirmada](https://github.com/antoniodepaduacanavieira/IBDCyber/actions/runs/49710876774). Busca, filtros, limpeza, ausência de resultados e acesso à galeria testados em produção com Edge nas larguras 320, 375, 768 e 1440 px. Axe em 390 px sem violações nas regras selecionadas nas duas listagens. 150 HTMLs validados, reconstrução limpa idêntica. ZIP entregas/IBDCyber-portal-20261216T033430431580Z.zip.
