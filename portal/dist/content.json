@@ -557,107 +557,115 @@
       },
       "pt": {
         "title": "Cooperação",
-        "eyebrow": "Atuação e diálogo",
-        "description": "Caminhos para apresentar propostas de cooperação ao IBDCyber em pesquisa, formação e políticas públicas de cibersegurança.",
-        "intro": "Uma cooperação começa quando as partes conseguem definir uma questão comum, suas responsabilidades e o resultado que pretendem construir.",
+        "eyebrow": "IBDCyber",
+        "description": "Como propor ao IBDCyber uma parceria em cibersegurança, convidar o Instituto para um debate ou apresentar uma ideia de pesquisa no Brasil ou no exterior.",
+        "intro": "Órgãos públicos, universidades, empresas e organizações da sociedade civil podem convidar o IBDCyber para uma conversa ou propor um trabalho em conjunto, no Brasil ou no exterior.",
         "sections": [
           {
-            "heading": "Experiências que merecem ser discutidas",
+            "heading": "O que sua organização pode propor",
             "paragraphs": [
-              "O IBDCyber inclui a cooperação nacional e internacional entre seus objetivos institucionais. Essa finalidade permite aproximar questões de políticas públicas, pesquisa e formação de experiências presentes em outros setores e países. O interesse está no que pode ser aprendido e nas condições necessárias para aplicar esse conhecimento.",
-              "A apresentação do Instituto registra participações em eventos e uma missão a Pittsburgh e Washington, D.C., em 2024. Esses registros compõem sua trajetória de interlocução. A participação em uma agenda, isoladamente, não define uma parceria permanente nem autoriza atribuir a terceiros compromissos com o Instituto."
+              "Um convite pode partir de uma dificuldade que outras instituições também enfrentam. Veja alguns exemplos de como apresentar essa questão ao Instituto."
+            ],
+            "proposals": [
+              [
+                "Debate sobre uma proposta de lei",
+                "Uma assessoria parlamentar pode indicar o trecho de um projeto que suscita dúvidas e sugerir uma discussão sobre quem seria afetado pela mudança."
+              ],
+              [
+                "Pesquisa em conjunto",
+                "Uma universidade pode propor um estudo sobre o que dificulta a adoção de medidas de segurança em pequenos municípios. Vale indicar quais dados já existem e que parte da pesquisa caberia ao Instituto."
+              ],
+              [
+                "Encontro entre profissionais",
+                "Uma associação empresarial pode reunir dúvidas comuns a seus associados e convidar o IBDCyber para uma conversa sobre critérios de segurança na contratação de fornecedores."
+              ],
+              [
+                "Oficina para a comunidade",
+                "Uma organização da sociedade civil pode propor uma oficina sobre fraudes digitais para o público que atende. Exemplos do cotidiano, sem dados pessoais, ajudam a escolher os assuntos mais úteis."
+              ]
             ]
           },
           {
-            "heading": "Quem pode apresentar uma pauta",
+            "heading": "Como manter o contato",
             "paragraphs": [
-              "Órgãos públicos podem trazer questões de capacidade institucional e políticas públicas. Pesquisadores e universidades podem propor perguntas de pesquisa e discussão de evidências. Empresas e entidades podem compartilhar desafios de seus setores. Organizações da sociedade civil podem contribuir com experiências sobre os efeitos das decisões digitais na vida das pessoas.",
-              "Uma proposta deve explicar o tema, a contribuição esperada de cada participante e a razão para desenvolver o trabalho em conjunto. Esses elementos ajudam a distinguir uma conversa inicial, um evento e um projeto com responsabilidades continuadas."
+              "Uma primeira conversa pode revelar que duas equipes trabalham na mesma questão por caminhos diferentes. Uma delas pode ter dados de pesquisa e a outra, experiência direta com as pessoas afetadas.",
+              "Se houver interesse mútuo, as equipes podem indicar uma pessoa de contato de cada lado e escolher o próximo passo. Pode ser a leitura de um estudo, uma reunião com outros especialistas ou a comparação de experiências entre países."
             ]
           },
           {
-            "heading": "Como iniciar",
+            "heading": "Antes de anunciar uma parceria",
             "paragraphs": [
-              "Apresente sua organização, uma breve descrição da pauta e o objetivo do contato. Quando houver material público que ajude a compreender a proposta, inclua o endereço de consulta. A equipe poderá avaliar a aderência ao propósito institucional e a viabilidade de uma conversa.",
-              "Prazos, recursos, uso de marcas, divulgação de resultados e responsabilidades devem ser acordados antes de qualquer iniciativa. Esta página abre um caminho de interlocução; não publica uma lista de parceiros ou assegura a aceitação de propostas. Os canais disponíveis estão reunidos na página de contato."
+              "O IBDCyber avalia cada convite antes de assumir um compromisso. Se a proposta avançar, as partes precisam combinar quem fará o quê, os prazos e os recursos necessários.",
+              "Em trabalhos que resultem em publicação, convém definir a autoria, a revisão e o uso dos dados. A divulgação da parceria e o uso de nomes e marcas dependem de autorização das instituições envolvidas."
             ]
           },
           {
-            "heading": "Notas técnicas para o debate público",
+            "heading": "Envie sua proposta",
             "paragraphs": [
-              "Para assessorias parlamentares e gestores: propostas de análise de um problema, comparação de alternativas e organização de fontes. A definição de escopo, equipe e revisão precede qualquer compromisso de entrega."
-            ]
-          },
-          {
-            "heading": "Formação para quem decide",
-            "paragraphs": [
-              "Para dirigentes e equipes: possibilidades de oficinas sobre riscos, responsabilidades e decisões em cibersegurança. Programa, instrutores e condições de participação dependem de análise de viabilidade."
-            ]
-          },
-          {
-            "heading": "Pesquisa e diálogos técnicos",
-            "paragraphs": [
-              "Para pesquisadores e organizações: propostas de estudos e encontros temáticos, com pergunta de pesquisa, responsabilidades e forma de divulgação acordadas entre os participantes."
-            ]
-          },
-          {
-            "heading": "Como apresentar uma proposta",
-            "paragraphs": [
-              "Envie o tema, o público, o objetivo e o prazo pretendido para administrativo@ibdcyber.org.br. Essas possibilidades de cooperação são pontos de partida para análise; não constituem serviços com contratação ou disponibilidade confirmadas."
-            ]
+              "Apresente sua organização e diga o que espera do IBDCyber. Se houver uma data prevista ou um documento público que ajude a entender o assunto, inclua essa informação."
+            ],
+            "sample": [
+              "Exemplo de primeiro contato",
+              "Nossa universidade está estudando como pequenas prefeituras escolhem fornecedores de tecnologia. Gostaríamos de conversar com o IBDCyber sobre as perguntas que vamos fazer aos gestores. Podemos enviar o roteiro para uma primeira leitura?"
+            ],
+            "contact": true
           }
         ]
       },
       "en": {
         "title": "Cooperation",
-        "eyebrow": "Work and dialogue",
-        "description": "Ways to introduce cooperation proposals to IBDCyber in cybersecurity research, education and public policy.",
-        "intro": "Cooperation starts when participants can define a shared question, their responsibilities and the result they intend to produce together.",
+        "eyebrow": "IBDCyber",
+        "description": "How to propose a cybersecurity partnership with IBDCyber, invite the Institute to a discussion or suggest a joint study in Brazil or abroad.",
+        "intro": "Public agencies, universities, businesses and civil society organisations in Brazil and abroad can invite IBDCyber to a discussion or propose a joint project.",
         "sections": [
           {
-            "heading": "Experience worth discussing",
+            "heading": "What you can propose",
             "paragraphs": [
-              "IBDCyber includes national and international cooperation among its institutional objectives. This purpose connects questions of public policy, research and education with experience in other sectors and countries. The interest lies in what can be learned and the conditions needed to apply that knowledge.",
-              "The Institute's presentation records participation in events and a mission to Pittsburgh and Washington, D.C., in 2024. These entries form part of its record of institutional engagement. Participation in an event alone does not establish an ongoing partnership or allow commitments to be attributed to other organisations."
+              "Your organisation may be facing a problem that others share. Here are a few ways to bring it to the Institute."
+            ],
+            "proposals": [
+              [
+                "A discussion about a bill",
+                "Legislative staff could point to a particular clause in a bill and invite the Institute to discuss who would be affected by the change."
+              ],
+              [
+                "Joint research",
+                "A university could propose a study of the obstacles small municipalities face when adopting security measures. It helps to identify the data already available and the role the Institute might play."
+              ],
+              [
+                "A meeting for practitioners",
+                "A trade association could collect questions from its members and invite IBDCyber to discuss how to assess security when selecting suppliers."
+              ],
+              [
+                "A community workshop",
+                "A civil society organisation could suggest a workshop on online fraud for the people it serves. Everyday examples, stripped of personal details, can help identify the most useful topics."
+              ]
             ]
           },
           {
-            "heading": "Who can introduce a subject",
+            "heading": "Staying in touch",
             "paragraphs": [
-              "Public bodies can bring questions about institutional capacity and public policy. Researchers and universities can propose research questions and discussions of evidence. Businesses and representative organisations can explain challenges in their sectors. Civil society organisations can contribute experience of how digital decisions affect people's lives.",
-              "A proposal should describe the subject, the contribution expected from each participant and the reason for working together. These details help distinguish an initial conversation, a one-off event and a project with continuing responsibilities. They also provide a basis for considering whether the proposed activity fits the Institute's purpose."
+              "A first conversation may reveal that two teams are approaching the same problem from different angles. One may have research data while the other works directly with the people affected.",
+              "If both teams want to continue, each can name a contact and agree on a next step. They might review a study, invite other specialists to a meeting or compare experiences across countries."
             ]
           },
           {
-            "heading": "How to begin",
+            "heading": "Before announcing a partnership",
             "paragraphs": [
-              "Introduce your organisation, briefly describe the subject and explain the aim of the contact. If public material would help the team understand the proposal, include a link. The team can then consider its relevance and whether a discussion would be useful.",
-              "Timing, resources, use of brands, publication of results and responsibilities should be agreed before an initiative begins. This page offers a way to start a conversation. It does not list confirmed partners or guarantee acceptance of proposals. Available channels are gathered on the contact page."
+              "IBDCyber reviews each invitation before making a commitment. If both sides wish to proceed, they need to agree on responsibilities, timing and resources.",
+              "For a joint publication, the parties should discuss authorship, review and use of data. Announcing a partnership or using an organisation’s name or logo requires the consent of the institutions involved."
             ]
           },
           {
-            "heading": "Technical briefs for public debate",
+            "heading": "Send a proposal",
             "paragraphs": [
-              "For parliamentary staff and public managers: proposals to analyse an issue, compare alternatives and organise sources. Scope, staffing and review must be agreed before any delivery commitment."
-            ]
-          },
-          {
-            "heading": "Education for decision-makers",
-            "paragraphs": [
-              "For leaders and teams: potential workshops on cybersecurity risks, responsibilities and decisions. Programmes, instructors and participation conditions depend on a feasibility assessment."
-            ]
-          },
-          {
-            "heading": "Research and technical dialogue",
-            "paragraphs": [
-              "For researchers and organisations: proposals for studies and thematic discussions, with an agreed research question, responsibilities and publication arrangements."
-            ]
-          },
-          {
-            "heading": "How to submit a proposal",
-            "paragraphs": [
-              "Email the topic, intended audience, objective and proposed timeframe to administrativo@ibdcyber.org.br. These cooperation possibilities are starting points for assessment, not services with confirmed availability or contracting terms."
-            ]
+              "Introduce your organisation and explain what you would like IBDCyber to contribute. Include any proposed dates and links to relevant public documents."
+            ],
+            "sample": [
+              "Example of an opening email",
+              "Our university is studying how small municipalities select technology suppliers. We would like to discuss our interview questions with IBDCyber before we speak to local officials. Could we send you a draft for an initial review?"
+            ],
+            "contact": true
           }
         ]
       }

@@ -43,6 +43,14 @@ def section_html(s,index,lang):
   for key,description in s['areas'].items():
    parts.append(f'<a href="{href(key,lang)}"><h3>{esc(pages[key][lang]["title"])} <span aria-hidden="true">→</span></h3><p>{esc(description)}</p></a>')
   parts.append('</div>')
+ if s.get('proposals'):
+  parts.append('<dl class="cooperation-options">')
+  for title,description in s['proposals']:
+   parts.append(f'<div><dt>{esc(title)}</dt><dd>{esc(description)}</dd></div>')
+  parts.append('</dl>')
+ if s.get('sample'):
+  label,message=s['sample']
+  parts.append(f'<div class="proposal-example"><strong>{esc(label)}</strong><p>{esc(message)}</p></div>')
  if s.get('contact'):
   email=esc(pages['contact']['email'])
   parts.append(f'<a class="work-email" href="mailto:{email}">{email}</a>')
@@ -97,7 +105,7 @@ home=lambda lang:render_home(lang,pages,data,tx,link,button,event,resource).repl
 index={'pt':[],'en':[]}
 def save(path,title,description,body,id,lang,alternate=None):
  alt=alternate or href(id,'en' if lang=='pt' else 'pt')
- doc=f'''<!doctype html><html lang="{'pt-BR' if lang=='pt' else 'en'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)} | IBDCyber</title><meta name="description" content="{esc(description)}"><meta name="robots" content="index,follow"><meta name="theme-color" content="#06192b"><link rel="alternate" hreflang="{'en' if lang=='pt' else 'pt-BR'}" href="{alt}"><link rel="icon" href="/assets/logo-white.png"><link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/theme.css"><link rel="stylesheet" href="/light.css?v=contact-20261103"><script src="/site.js" defer></script></head><body>{header(id,lang,alt)}<noscript><p class="no-js">{tx(lang,'As páginas e os links funcionam sem JavaScript. Busca e filtros precisam dele para atualizar os resultados.','Pages and links work without JavaScript. Search and filters require it to update results.')}</p><style>.nav{{display:flex!important}}.menu-toggle{{display:none}}</style></noscript>{body}{footer(lang,id!='work')}</body></html>'''
+ doc=f'''<!doctype html><html lang="{'pt-BR' if lang=='pt' else 'en'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)} | IBDCyber</title><meta name="description" content="{esc(description)}"><meta name="robots" content="index,follow"><meta name="theme-color" content="#06192b"><link rel="alternate" hreflang="{'en' if lang=='pt' else 'pt-BR'}" href="{alt}"><link rel="icon" href="/assets/logo-white.png"><link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/theme.css"><link rel="stylesheet" href="/light.css?v=contact-20261103"><script src="/site.js" defer></script></head><body>{header(id,lang,alt)}<noscript><p class="no-js">{tx(lang,'As páginas e os links funcionam sem JavaScript. Busca e filtros precisam dele para atualizar os resultados.','Pages and links work without JavaScript. Search and filters require it to update results.')}</p><style>.nav{{display:flex!important}}.menu-toggle{{display:none}}</style></noscript>{body}{footer(lang,id not in ('work','cooperation'))}</body></html>'''
  out=DIST/path.strip('/')/'index.html';out.parent.mkdir(parents=True,exist_ok=True);out.write_text(doc,encoding='utf-8')
  return doc
 for lang in ['pt','en']:
