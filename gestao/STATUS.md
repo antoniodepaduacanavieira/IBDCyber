@@ -113,3 +113,5 @@ Publicação concluída na [execução 49706770316](https://github.com/antoniode
 ## 16/12/2026 | Agenda por ano
 
 Nove atividades em PT e EN, com datas, resumos, fontes e acesso aos vídeos da CCT. Comunicados preservados sem presumir resultados. [Publicação confirmada](https://github.com/antoniodepaduacanavieira/IBDCyber/actions/runs/49710876774). Busca, filtros, limpeza, ausência de resultados e acesso à galeria testados em produção com Edge nas larguras 320, 375, 768 e 1440 px. Axe em 390 px sem violações nas regras selecionadas nas duas listagens. 150 HTMLs validados, reconstrução limpa idêntica. ZIP entregas/IBDCyber-portal-20261216T033430431580Z.zip.
+
+16/12/2026. Atuação e serviços em PT e EN. Rede de relacionamentos, exemplo hipotético de prazo, audiência da CCT, missão aos EUA e RSA Conference. Publicação 49723392696 confirmada. Validação de 150 HTMLs e reconstrução idêntica. Navegação local e pública testada em Edge a 320, 375, 768 e 1440 px. ZIP entregas/IBDCyber-portal-20261216T050636565808Z.zip.
