@@ -125,3 +125,5 @@ Nove atividades em PT e EN, com datas, resumos, fontes e acesso aos vídeos da C
 16/12/2026. Revisão desktop publicada em PT e EN. Execução 49738398962 concluída, testes repetidos no domínio público. Relatório em gestao/auditorias/desktop-2026-12-16.md. Pacote entregas/IBDCyber-portal-20261216T065140859429Z.zip.
 
 16/12/2026. Foto fornecida da audiência da CCT na abertura do carrossel de 11 imagens e na matéria após o link da Agência Senado. Publicação 49829335722 confirmada. PT e EN verificados em 320, 390, 1024 e 1440 px antes e depois do envio. ZIP entregas/IBDCyber-portal-20261216T151258256105Z.zip.
+
+16/12/2026. Link do acervo da TV Senado na CCT atualizado para o YouTube em PT e EN. Publicação 49892077782 verificada no domínio público, mantendo os três players. ZIP entregas/IBDCyber-portal-20261216T200516684300Z.zip.
