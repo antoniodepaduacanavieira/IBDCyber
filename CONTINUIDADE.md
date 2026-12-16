@@ -74,3 +74,7 @@ A conta e a senha são segredos do ambiente hostgator-production, restrito à br
 
 A rotina confere a pasta pública, salva cópias dos arquivos substituídos fora da raiz pública e verifica por HTTPS os arquivos publicados. Mantém no servidor os arquivos retirados do projeto. Se houver divergência em arquivo que seria substituído, reconciliar as versões antes de repetir o fluxo. Para retornar à versão anterior, reverter a mudança no Git, validar e enviar a reversão. Conferir periodicamente o espaço dos backups na hospedagem.
 
+
+## Vídeos da audiência da CCT
+
+As duas edições legendadas ficam na raiz pública da HostGator e fora do Git por tamanho. Os endereços são relativos. O comando de empacotamento usa curl para baixar os dois vídeos, confere os hashes SHA-256 em ferramentas/portal.py e inclui ambos na raiz do ZIP. A geração de páginas dispensa esses downloads. Para testar a reprodução local dos três vídeos, extrair o ZIP completo. Se houver substituição intencional das edições, conferir os novos arquivos, atualizar as durações e hashes e testar o pacote antes de publicar.

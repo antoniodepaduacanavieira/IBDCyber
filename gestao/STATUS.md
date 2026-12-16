@@ -99,3 +99,7 @@ Versão IBDCyber-portal-20261215T233150397847Z.zip publicada na HostGator. Os 18
 ## Publicação na nuvem em 15/12/2026
 
 Fluxo Publicar na HostGator configurado para a master e testado em produção. A [execução 49688648717](https://github.com/antoniodepaduacanavieira/IBDCyber/actions/runs/49688648717) publicou as duas páginas iniciais com finais de linha do Git e confirmou o conteúdo por HTTPS. Conferência adicional de www nos dois idiomas aprovada. O procedimento em CONTINUIDADE.md substitui a rotina local de envio. O ZIP continua disponível no fluxo de validação.
+
+## 16/12/2026 | Galeria da audiência da CCT
+
+Publicação concluída na [execução 49706770316](https://github.com/antoniodepaduacanavieira/IBDCyber/actions/runs/49706770316). Resumos de 09:42 e 40:08 ao lado da participação institucional de 02:13, empilhados no celular. Verificação em Edge nas larguras de 375 e 1440 px em PT e EN, no ZIP extraído e em produção com e sem www. Reprodução, duração, pausa entre vídeos, links e disposição aprovados. 150 HTMLs verificados e geração limpa idêntica. ZIP completo em entregas/IBDCyber-portal-20261216T030447978201Z.zip.
