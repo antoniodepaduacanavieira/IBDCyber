@@ -3092,12 +3092,35 @@
       "listing": {
         "pt": "Como proteger os serviços digitais diante dos avanços da IA? A audiência reuniu representantes do governo e de empresas de tecnologia.",
         "en": "How can Brazil protect digital services as AI advances? Government officials and technology companies discussed the risks at a Senate hearing."
-      }
+      },
+      "photo": "/assets/foto-audiencia.jpeg"
     }
   ],
   "carousel": {
     "intervalMs": 6000,
     "slides": [
+      {
+        "image": "/assets/foto-audiencia.jpeg",
+        "width": 1280,
+        "height": 854,
+        "title": {
+          "pt": "Audiência no Senado",
+          "en": "Senate hearing"
+        },
+        "description": {
+          "pt": "IA e cibersegurança na CCT, em 9 de dezembro de 2026.",
+          "en": "AI and cybersecurity at the CCT, 9 December 2026."
+        },
+        "caption": {
+          "pt": "Participantes da audiência sobre inteligência artificial e cibersegurança na Comissão de Ciência e Tecnologia do Senado, em 9 de dezembro de 2026.",
+          "en": "Participants at the Senate Science and Technology Committee hearing on AI and cybersecurity, 9 December 2026."
+        },
+        "alt": {
+          "pt": "Seis participantes posam diante do painel com o mapa-múndi na sala da comissão.",
+          "en": "Six participants pose in front of the world map in the Senate committee room."
+        },
+        "sourceFile": "foto-audiencia.jpeg"
+      },
       {
         "image": "/assets/gallery-p14-3.png",
         "width": 860,

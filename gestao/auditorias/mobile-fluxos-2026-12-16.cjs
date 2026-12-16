@@ -29,7 +29,8 @@ for(const lang of ['pt','en']){
  console.log('small',await p.locator('a:visible').evaluateAll(a=>a.filter(e=>e.getBoundingClientRect().height<36).map(e=>[e.parentElement.className,e.textContent.slice(0,40)])));
  }
  if(width===320||width===844||width===390){
- for(let i=0;i<10;i++){
+ const total=await p.locator('[data-slide]').count();assert.equal(total,11);
+for(let i=0;i<total;i++){
  const slide=p.locator('[data-slide]:visible img');
  await slide.evaluate(e=>e.decode());
  const r=await slide.boundingBox();

@@ -19,7 +19,8 @@ for(let i=0;i<7;i++){
  await p.keyboard.press('Tab');
 }
 const sizes=[];
-for(let i=0;i<10;i++){
+const total=await p.locator('[data-slide]').count();assert.equal(total,11);
+for(let i=0;i<total;i++){
 const slide=p.locator('[data-slide]:visible img');
 await slide.evaluate(img=>img.decode());
 assert.equal(await slide.evaluate(el=>getComputedStyle(el).objectFit),'contain');

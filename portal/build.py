@@ -124,6 +124,9 @@ for lang in ['pt','en']:
    if img:body+=f'<figure><img src="/assets/{img}.png" alt="{esc(title)}"><figcaption>{tx(lang,"Registro da apresentação institucional do IBDCyber.","Image from the IBDCyber institutional presentation.")}</figcaption></figure>'
    if item.get('media'):
     body+=hearing_links(item,lang)
+    if item.get('photo'):
+     photo=next(slide for slide in data['carousel']['slides'] if slide['image']==item['photo'])
+     body+=f'''<figure class="hearing-photo"><img src="{esc(photo['image'])}" width="{photo['width']}" height="{photo['height']}" style="display:block;width:100%;height:auto;max-height:none;object-fit:contain" alt="{esc(photo['alt'][lang])}"><figcaption>{esc(photo['caption'][lang])}</figcaption></figure>'''
    body+=''.join('<p>'+esc(p)+'</p>' for p in paras if kind!='knowledge' or p.strip()!=summary.strip())
    for s in item.get('sections',[]):
     body+='<section><h2>'+esc(s['heading'][lang])+'</h2>'+''.join('<p>'+esc(v)+'</p>' for v in s['paragraphs'][lang])+'</section>'
