@@ -3,8 +3,8 @@ const assert=require('node:assert/strict');
 (async()=>{
  const b=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true});
  try {
- for(const width of [320,375,430,768,1024,1440]){
-  const p=await b.newPage({isMobile:width<980,hasTouch:true,viewport:{width,height:width<600?740:950},reducedMotion:'reduce'});
+ for(const width of [320,375,434,768,844,1024,1440]){
+  const p=await b.newPage({isMobile:width<980,hasTouch:true,viewport:{width,height:width===844?390:width<600?740:950},reducedMotion:'reduce'});
   p.setDefaultTimeout(20000);
   for(const lang of ['pt','en']){
    const root=process.argv[2] || 'https://ibdcyber.org.br/';
@@ -33,6 +33,10 @@ const assert=require('node:assert/strict');
     await video.evaluate(async v=>{let img=new Image();img.src=v.poster;await img.decode();v.muted=true;await v.play()});
     await p.waitForFunction(j=>document.querySelectorAll('video')[j].currentTime>0.12,i);
     assert.ok(Math.abs(await video.evaluate(v=>v.duration)-[581.5,2408.21,132.7][i])<0.1);
+    const box=await video.boundingBox();
+    assert.ok(box.x>=0 && box.x+box.width<=width && Math.abs(box.width/box.height-16/9)<0.02);
+    if(width<=925)assert.ok(box.width<=480);
+    assert.equal(await video.evaluate(v=>getComputedStyle(v).objectFit),'contain');
     assert.equal(await films.evaluateAll(v=>v.filter(el=>!el.paused).length),1);
    }
    console.log(width,lang,'OK');

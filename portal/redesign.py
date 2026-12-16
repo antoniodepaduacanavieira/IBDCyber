@@ -43,7 +43,7 @@ def hearing_media(item,lang):
         title=escape(m['title'][lang])
         label=title if m is not item['media'] else t('Participação do IBDCyber','IBDCyber’s contribution')
         return f'''<div class="cct-film">
-        <video controls playsinline preload="none" aria-label="{title}" poster="/{m['poster']}" src="/{m['video']}" width="1280" height="720"></video>
+        <video controls playsinline preload="none" aria-label="{title}" poster="/{m['poster']}" src="/{m['video']}" style="width:100%;max-width:100%;height:auto;aspect-ratio:16/9;object-fit:contain"></video>
         <div class="cct-caption"><span>{m['time']}</span><a href="/{m['video']}" aria-label="{t('Abrir MP4','Open MP4')} · {title}">{t('Abrir MP4','Open MP4')} ↗</a></div>
         <h3>{label}</h3></div>'''
     return f'''<section class="cct-media" id="videos" aria-labelledby="cct-heading">

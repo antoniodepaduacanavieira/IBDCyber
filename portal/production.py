@@ -1,5 +1,6 @@
 """Production discovery metadata, without changing portable navigation links."""
 import json
+import hashlib
 import re
 import posixpath
 import html
@@ -26,6 +27,23 @@ def enhance(directory, root):
         # Inline the modest homepage stylesheet to avoid render-blocking requests.
         # Internal pages share one cached bundle with the same cascade.
         replacement = '<style>' + css + '</style>' if relative in ('pt/index.html', 'en/index.html') else '<link rel="stylesheet" href="' + posixpath.relpath('portal.css', posixpath.dirname(relative) or '.') + '">'
+        if 'class="cct-gallery"' in text:
+            # Keep the full frame visible even if a phone still holds the pre-gallery CSS.
+            version = hashlib.sha256(css.encode()).hexdigest()[:12]
+            replacement = replacement.replace('portal.css"', f'portal.css?v={version}"')
+            replacement += """<style>
+@media(max-width:925px){
+ .cct-media .cct-gallery{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+ .cct-media .cct-film{width:100%;min-width:0;max-width:480px;margin-inline:auto}
+ .cct-film video{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#091d2c}
+ .cct-film .cct-caption{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 16px;margin-top:4px}
+ .cct-caption a{display:inline-flex;align-items:center;min-height:44px}
+ .cct-film h3{margin:0 0 4px}
+}
+@media(max-width:925px) and (orientation:landscape) and (max-height:440px){
+ .cct-media .cct-film{max-width:min(480px,125svh)}
+}
+</style>"""
         first = re.search(styles, text)
         if first:
             text = text[:first.start()] + replacement + re.sub(styles, '', text[first.end():])
