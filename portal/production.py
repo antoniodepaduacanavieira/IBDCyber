@@ -20,7 +20,7 @@ def enhance(directory, root):
     (directory / 'portal.css').write_text(css, encoding='utf-8')
     images = json.loads((root / 'source/images.json').read_text(encoding='utf-8'))
     version = hashlib.sha256(css.encode()).hexdigest()[:12]
-    js_version = hashlib.sha256((directory / 'site.js').read_bytes()).hexdigest()[:12]
+    js_version = hashlib.sha256((directory / 'site.js').read_text(encoding='utf-8').encode('utf-8')).hexdigest()[:12]
     error_page = directory / '404.html'
     if error_page.exists():
         error_page.write_text(re.sub(r'<link rel="stylesheet" href="[^"]+">', '', error_page.read_text(encoding='utf-8')).replace('</head>', '<style>'+css+'</style></head>'), encoding='utf-8')
