@@ -103,3 +103,7 @@ Fluxo Publicar na HostGator configurado para a master e testado em produção. A
 ## 16/12/2026 | Galeria da audiência da CCT
 
 Publicação concluída na [execução 49706770316](https://github.com/antoniodepaduacanavieira/IBDCyber/actions/runs/49706770316). Resumos de 09:42 e 40:08 ao lado da participação institucional de 02:13, empilhados no celular. Verificação em Edge nas larguras de 375 e 1440 px em PT e EN, no ZIP extraído e em produção com e sem www. Reprodução, duração, pausa entre vídeos, links e disposição aprovados. 150 HTMLs verificados e geração limpa idêntica. ZIP completo em entregas/IBDCyber-portal-20261216T030447978201Z.zip.
+
+## 16/12/2026 | Botão de acesso aos vídeos na capa
+
+[Publicação concluída](https://github.com/antoniodepaduacanavieira/IBDCyber/actions/runs/49708338637). Botão bilíngue com destino #videos e link separado para a cobertura. Testes locais e no domínio público com toque emulado no Edge em 320, 375, 430, 768, 1024 e 1440 px, PT e EN. Conferidos posicionamento da galeria, largura, três reproduções e pausa ao trocar de vídeo. Em 390 px, menu móvel testado e axe sem violações nas regras selecionadas nas duas capas e duas matérias. Sem teste em aparelho físico. ZIP completo em entregas/IBDCyber-portal-20261216T031548223400Z.zip.
