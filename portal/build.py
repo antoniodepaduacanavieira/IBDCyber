@@ -35,9 +35,22 @@ def event(item,lang):
 def areas(lang):
  ids=['policy','research','education','cooperation']
  return '<div class="areas">'+''.join(f'<a class="area" href="{href(id,lang)}"><span class="num">0{i+1}</span><div><h3>{esc(pages[id][lang]["title"])}</h3><p>{esc(pages[id][lang]["description"])}</p></div><span aria-hidden="true">↗</span></a>' for i,id in enumerate(ids))+'</div>'
+def agenda_entry(item,lang):
+ url=detail('events',item,lang)
+ category=esc(item['type'][lang])
+ summary=esc(item.get('listing',item['summary'])[lang])
+ label=esc(item['displayDate'][lang]) if len(item['date'])>4 else ''
+ date=f'<time datetime="{esc(item["date"])}">{label}</time>' if label else ''
+ video=f'<a class="agenda-watch" href="{url}#videos">{tx(lang,"Assista aos vídeos","Watch the videos")} ↗</a>' if item.get('media') else ''
+ return f'''<article class="agenda-entry" data-filter-item data-category="{category}">
+ <div class="entry-meta">{date}<span>{category}</span></div>
+ <div><h3><a href="{url}">{esc(item['title'][lang])}<span aria-hidden="true"> →</span></a></h3>
+ <p>{summary}</p>{video}</div></article>'''
+
 def filters(items,key,lang):
+ agenda=key=='type'
  cats=sorted(set(x[key][lang] for x in items))
- return f'''<form class="filters" data-filters><label>{tx(lang,'Buscar nesta seção','Search this section')}<input type="search" name="q" placeholder="{tx(lang,'Palavra ou assunto','Keyword or topic')}"></label><label>{tx(lang,'Filtrar por tema','Filter by topic')}<select name="topic"><option value="">{tx(lang,'Todos os temas','All topics')}</option>{''.join('<option>'+esc(c)+'</option>' for c in cats)}</select></label><button class="button light" type="reset">{tx(lang,'Limpar','Reset')}</button></form><p class="filter-count" role="status" aria-live="polite"></p><p class="empty" hidden>{tx(lang,'Nenhum resultado nesta seleção. Limpe os filtros ou tente outro termo.','No results for this selection. Reset the filters or try another term.')}</p>'''
+ return f'''<form class="filters" data-filters><label>{tx(lang,('Buscar na agenda' if agenda else 'Buscar nesta seção'),('Search events' if agenda else 'Search this section'))}<input type="search" name="q" placeholder="{tx(lang,('Ex.: Senado, RSA, 2025' if agenda else 'Palavra ou assunto'),('Try Senate, RSA or 2025' if agenda else 'Keyword or topic'))}"></label><label>{tx(lang,('Tipo de atividade' if agenda else 'Filtrar por tema'),('Event type' if agenda else 'Filter by topic'))}<select name="topic"><option value="">{tx(lang,('Todos os tipos' if agenda else 'Todos os temas'),('All types' if agenda else 'All topics'))}</option>{''.join('<option>'+esc(c)+'</option>' for c in cats)}</select></label><button class="button light" type="reset">{tx(lang,'Limpar','Reset')}</button></form><p class="filter-count" role="status" aria-live="polite"></p><p class="empty" hidden>{tx(lang,'Nenhum resultado nesta seleção. Limpe os filtros ou tente outro termo.','No results for this selection. Reset the filters or try another term.')}</p>'''
 def heading(lang,title,eyebrow,intro,parent=None):
  return f'<section class="page-heading"><div class="wrap"><div class="breadcrumb"><a href="{href("home",lang)}">{tx(lang,"Início","Home")}</a> / '+(f'<a href="{href(parent,lang)}">{esc(pages[parent][lang]["title"])}</a> / ' if parent else '')+f'{esc(title)}</div><p class="eyebrow">{esc(eyebrow)}</p><h1>{esc(title)}</h1><p class="lead">{esc(intro)}</p></div></section>'
 def standard(id,lang):
@@ -53,7 +66,10 @@ def standard(id,lang):
  if id=='leadership':pic=f'<figure><img class="portrait" src="/assets/director.png" alt="{tx(lang,'Carlos Diego de Araújo, diretor-presidente do IBDCyber','Carlos Diego de Araújo, president of IBDCyber')}" width="880" height="1280"><figcaption>{tx(lang,"Acervo da apresentação institucional do IBDCyber.","From the IBDCyber institutional presentation.")}</figcaption></figure>'
  listing=''
  if id=='knowledge':listing=filters(data['knowledge'],'topic',lang)+'<div class="small-grid">'+''.join(resource(x,lang) for x in data['knowledge'])+'</div>'
- if id=='agenda':listing=filters(data['events'],'type',lang)+agenda_groups(data['events'],lang,event)
+ if id=='agenda':
+  toggle='<button hidden type="button" class="agenda-toggle" aria-expanded="false" aria-controls="agenda-filters">'+tx(lang,'Buscar e filtrar','Search and filter')+'</button>'
+  listing=toggle+filters(data['events'],'type',lang).replace('<form ','<form id="agenda-filters" ')+agenda_groups(data['events'],lang,agenda_entry)
+  return '<main id="main" class="calendar-page">'+heading(lang,p['title'],p['eyebrow'],p['intro'])+'<div class="wrap event-calendar">'+listing+'</div></main>'
  if id=='front':listing=timeline(data['events'],lang,detail)
  if id=='knowledge':
   return '<main id="main">'+heading(lang,p['title'],p['eyebrow'],p['intro'])+'<section class="wrap section knowledge-library" aria-label="'+tx(lang,'Acervo de conhecimento','Knowledge collection')+'">'+listing+'</section></main>'
@@ -76,9 +92,11 @@ for lang in ['pt','en']:
  for kind in ['knowledge','events']:
   for item in data[kind]:
    parent='knowledge' if kind=='knowledge' else 'agenda';title=item['title'][lang];summary=item['summary'][lang]
-   paras=item.get('body',{}).get(lang,[]) or [tx(lang,'Este material é uma referência externa selecionada para consulta. A autoria, a atualização e o conteúdo integral pertencem à instituição indicada na fonte.','This is a selected external resource. Authorship, updates and the complete content belong to the institution named as its source.')]
+   paras=item.get('body',{}).get(lang,[])
+   if kind=='knowledge' and not paras: paras=[tx(lang,'Este material é uma referência externa selecionada para consulta. A autoria, a atualização e o conteúdo integral pertencem à instituição indicada na fonte.','This is a selected external resource. Authorship, updates and the complete content belong to the institution named as its source.')]
    label=item['topic'][lang] if kind=='knowledge' else item['type'][lang]
-   body='<main id="main">'+heading(lang,title,label,summary,parent)+'<div class="wrap article-layout"><aside class="side-nav">'+link(parent,lang,tx(lang,'Voltar à listagem','Back to listing'))+'</aside><article class="body-content">'
+   if kind=='events': label+=' · '+item['displayDate'][lang]
+   body='<main id="main">'+heading(lang,title,label,summary,parent)+'<div class="wrap article-layout"><aside class="side-nav">'+link(parent,lang,tx(lang,'Voltar à agenda','All events') if kind=='events' else tx(lang,'Voltar à listagem','Back to listing'))+'</aside><article class="body-content">'
    img='rsa' if 'rsa' in item['id'].lower() else 'mission' if 'miss' in item['id'].lower() else None
    if img:body+=f'<figure><img src="/assets/{img}.png" alt="{esc(title)}"><figcaption>{tx(lang,"Registro da apresentação institucional do IBDCyber.","Image from the IBDCyber institutional presentation.")}</figcaption></figure>'
    if item.get('media'):
@@ -87,7 +105,10 @@ for lang in ['pt','en']:
    for s in item.get('sections',[]):
     body+='<section><h2>'+esc(s['heading'][lang])+'</h2>'+''.join('<p>'+esc(v)+'</p>' for v in s['paragraphs'][lang])+'</section>'
    if item.get('agenda'): body+='<h2>'+tx(lang,'Pauta','Agenda')+'</h2><ul>'+''.join('<li>'+esc(topic)+'</li>' for topic in item['agenda'][lang])+'</ul>'
-   if item.get('sourceType')=='institutional-notice':
+   if kind=='events' and item.get('sourceUrl'):
+    source=tx(lang,'Apresentação do IBDCyber','IBDCyber presentation') if item['id'] in ('rsa2025','mission2024') else tx(lang,'Senado Federal','Brazilian Senate')
+    body+='<div class="source-box"><a href="'+esc(item['sourceUrl'])+'">'+tx(lang,'Fonte','Source')+': '+source+' ↗</a></div>'
+   elif item.get('sourceType')=='institutional-notice':
     body+='<div class="source-box"><strong>'+tx(lang,'Comunicado do IBDCyber','IBDCyber announcement')+'</strong><p>'+tx(lang,'Data do comunicado: ','Announcement date: ')+esc(item.get('sourceDate',item['date']))+'</p></div>'
    else:
     body+=f'<div class="source-box"><strong>{tx(lang,"Fonte","Source")}: {esc(item["sourceLabel"])}</strong><p><a href="{esc(item["sourceUrl"])}">{tx(lang,"Abrir documento ou página de origem","Open source document or page")} ↗</a></p><span>{tx(lang,"Referência conferida em: ","Source checked on: ")+esc(item.get("reviewedAt",item.get("date","2026-10-17")))}</span></div>'

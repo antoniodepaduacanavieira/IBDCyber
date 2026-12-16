@@ -199,3 +199,28 @@ body{background:#fffefa;color:var(--ink);font-size:18px}
 .hearing-actions .watch-cct:hover{background:#18546a}
 .hearing-actions a:focus-visible{outline:3px solid #865a10;outline-offset:3px}
 @media(max-width:600px){.hearing-actions{flex-flow:row wrap;gap:6px 16px;width:100%}.hearing-actions .watch-cct{flex:1 0 auto}.hearing-actions .text-link{justify-content:center;flex:1 0 auto}}
+
+.event-calendar{padding-top:32px;padding-bottom:60px}
+.event-calendar .filters{margin:0;max-width:none}
+.event-calendar .filter-count{font-size:15px;margin:16px 0}
+.event-calendar .agenda-group{display:grid;grid-template-columns:14% minmax(0,1fr);gap:24px;border-top:2px solid #a9894a;margin:28px 0}
+.event-calendar [hidden]{display:none!important}
+.event-calendar .agenda-group h2{font-size:clamp(28px,3vw,42px);margin:24px 0;color:#153847;letter-spacing:-.03em}
+.agenda-entry{display:grid;grid-template-columns:26% 1fr;gap:20px;padding:28px 0;border-bottom:1px solid #d7e0e1}
+.agenda-entry:last-child{border:0}
+.entry-meta{display:flex;flex-direction:column;gap:6px;color:#49616b;font-size:15px;line-height:1.5}
+.entry-meta time{font-size:16px;font-weight:600;color:#123c4a}
+.agenda-entry h3{font-size:clamp(20px,1.7vw,25px);line-height:1.28;margin:0;letter-spacing:-.02em}
+.agenda-entry p{margin:9px 0 0;line-height:1.55;color:#344f59;font-size:17px;max-width:68ch}
+.agenda-entry a:hover,.agenda-entry a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.agenda-watch{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:#15546a;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:850px){.event-calendar .agenda-group{display:block}.event-calendar .agenda-group h2{margin:18px 0 0}.agenda-entry{display:block;padding:22px 0}.entry-meta{margin-bottom:10px;gap:3px}.agenda-entry p{font-size:16px}}
+
+.calendar-page .page-heading{padding:30px 0}
+.calendar-page .page-heading .eyebrow{display:none}
+.calendar-page .page-heading .breadcrumb{margin-bottom:16px}
+.calendar-page .page-heading .lead{margin-top:10px;line-height:1.5}
+.event-calendar .agenda-toggle{background:#10374a;border:none;color:white;font:inherit;font-weight:600;min-height:46px;padding:8px 16px;border-radius:5px}
+.agenda-toggle:after{content:'+';margin-left:14px}.agenda-toggle[aria-expanded=true]:after{content:'−'}
+.agenda-toggle[aria-expanded=true]{margin-bottom:14px}
+@media(max-width:850px){.calendar-page .page-heading{padding:18px 0}.event-calendar{padding-top:18px}.event-calendar .agenda-group{margin-top:12px}.event-calendar .filter-count{margin:10px 0}.calendar-page .lead{font-size:17px}}

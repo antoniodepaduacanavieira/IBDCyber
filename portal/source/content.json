@@ -695,44 +695,18 @@
         "en": "activity"
       },
       "pt": {
-        "title": "Agenda e registros",
-        "eyebrow": "Trajetória institucional",
-        "description": "Reuniões da FPCIBERSEG e participações informadas pelo IBDCyber, com datas, contexto e fontes.",
-        "intro": "Próximas reuniões, comunicados e registros de participação do IBDCyber na agenda de cibersegurança.",
-        "sections": [
-          {
-            "heading": "Consulte o contexto",
-            "paragraphs": [
-              "Os comunicados apresentam as informações fornecidas pelo Instituto. Os registros parlamentares levam às páginas oficiais do Senado, e as participações documentadas na apresentação institucional indicam essa origem."
-            ]
-          },
-          {
-            "heading": "Novas atividades",
-            "paragraphs": [
-              "Consulte cada comunicado para conhecer a data, o horário e a pauta das próximas atividades."
-            ]
-          }
-        ]
+        "title": "Agenda",
+        "eyebrow": "IBDCyber",
+        "description": "Audiências no Senado, reuniões da Frente Parlamentar e atividades do IBDCyber no Brasil e no exterior.",
+        "intro": "Audiências no Senado, reuniões da Frente Parlamentar e atividades do IBDCyber no Brasil e no exterior.",
+        "sections": []
       },
       "en": {
-        "title": "Activity and records",
-        "eyebrow": "Institutional record",
-        "description": "FPCIBERSEG meetings and activities reported by IBDCyber, with dates, context and sources.",
-        "intro": "Upcoming meetings, announcements and records of IBDCyber’s participation in the cybersecurity agenda.",
-        "sections": [
-          {
-            "heading": "Read the context",
-            "paragraphs": [
-              "Announcements present information supplied by the Institute. Parliamentary records link to official Senate pages, while activities documented in the institutional presentation identify that source."
-            ]
-          },
-          {
-            "heading": "Upcoming activities",
-            "paragraphs": [
-              "Read each announcement for the date, time and agenda of upcoming activities."
-            ]
-          }
-        ]
+        "title": "Events",
+        "eyebrow": "IBDCyber",
+        "description": "Senate hearings, parliamentary front meetings and IBDCyber activities in Brazil and abroad.",
+        "intro": "Senate hearings, parliamentary front meetings and IBDCyber activities in Brazil and abroad.",
+        "sections": []
       }
     },
     {
@@ -2585,29 +2559,29 @@
     {
       "id": "audiencia-publica-seguranca-cibernetica",
       "title": {
-        "pt": "Preparação da audiência sobre IA e cibersegurança",
-        "en": "Preparations for the AI and cybersecurity hearing"
+        "pt": "IBDCyber anuncia debate sobre cibersegurança no Senado",
+        "en": "IBDCyber announces a Senate debate on cybersecurity"
       },
       "summary": {
-        "pt": "Registro da preparação do debate realizado em 9 de dezembro de 2026 na CCT. A cobertura reúne vídeo e documentos oficiais.",
-        "en": "Background to the hearing held by CCT on 9 December 2026. Coverage includes video and official documents."
+        "pt": "O comunicado de novembro informou que a segurança cibernética seria tema de uma audiência pública.",
+        "en": "In November, the Institute announced plans for a Senate hearing on cybersecurity."
       },
       "body": {
         "pt": [
-          "A audiência foi realizada em 9 de dezembro de 2026. Este registro preserva o histórico de preparação do debate. A cobertura atualizada está disponível no link abaixo."
+          "A Comissão de Ciência e Tecnologia realizou a audiência em 9 de dezembro. O debate tratou dos riscos da inteligência artificial para a segurança digital."
         ],
         "en": [
-          "The hearing took place on 9 December 2026. This entry preserves the background to the debate. Updated coverage is linked below."
+          "The Science and Technology Committee held the hearing on 9 December. Speakers discussed how advances in AI affect digital security."
         ]
       },
       "date": "2026-11-15",
       "displayDate": {
-        "pt": "Registro de novembro de 2026",
-        "en": "November 2026 record"
+        "pt": "15 de novembro de 2026",
+        "en": "15 November 2026"
       },
       "type": {
-        "pt": "Registro preparatório",
-        "en": "Preparatory record"
+        "pt": "Comunicado",
+        "en": "Announcement"
       },
       "sourceType": "institutional-notice",
       "sourceLabel": "IBDCyber",
@@ -2625,24 +2599,28 @@
           }
         }
       ],
-      "reviewedAt": "2026-12-11"
+      "reviewedAt": "2026-12-11",
+      "listing": {
+        "pt": "O Instituto divulgou os planos para a audiência que a Comissão de Ciência e Tecnologia realizou em 9 de dezembro.",
+        "en": "The Institute announced plans for the hearing held by the Science and Technology Committee on 9 December."
+      }
     },
     {
       "id": "front-installation",
       "title": {
-        "pt": "Instalação da FPCIBERSEG",
-        "en": "Installation of FPCIBERSEG"
+        "pt": "Frente Parlamentar elege sua primeira comissão executiva",
+        "en": "Parliamentary front elects its first executive committee"
       },
       "summary": {
-        "pt": "Primeira reunião da Frente, com instalação, aprovação do estatuto e eleição da comissão executiva.",
-        "en": "The group's first meeting, including installation, approval of its rules and election of its executive committee."
+        "pt": "Na reunião de instalação da FPCIBERSEG, os parlamentares aprovaram o estatuto e elegeram a comissão executiva.",
+        "en": "Members of FPCIBERSEG adopted the group’s bylaws and elected its executive committee at the inaugural meeting."
       },
       "body": {
         "pt": [
-          "O Senado registra a reunião como realizada em 25 de março de 2025, no Auditório Petrônio Portela. Consulte a página oficial para pauta e resultado."
+          "A Frente Parlamentar de Apoio à Cibersegurança e à Defesa Cibernética iniciou seus trabalhos em 25 de março de 2025, no Auditório Petrônio Portela, no Senado Federal."
         ],
         "en": [
-          "The Senate records the meeting as held on 25 March 2025 at Auditório Petrônio Portela. Consult the official page for its agenda and outcome."
+          "The parliamentary front for cybersecurity and cyber defence first met on 25 March 2025 in the Petrônio Portela Auditorium at the Brazilian Senate."
         ]
       },
       "date": "2025-03-25",
@@ -2651,8 +2629,8 @@
         "en": "25 March 2025"
       },
       "type": {
-        "pt": "Agenda parlamentar",
-        "en": "Parliamentary activity"
+        "pt": "Reunião da Frente",
+        "en": "Parliamentary front meeting"
       },
       "sourceLabel": "Senado Federal",
       "sourceUrl": "https://legis.senado.leg.br/atividade/comissoes/comissao/2716/reuniao/13380"
@@ -2660,19 +2638,19 @@
     {
       "id": "front-opening",
       "title": {
-        "pt": "Abertura dos trabalhos da Frente",
-        "en": "Opening of the group's work"
+        "pt": "Quanto custa a insegurança cibernética no Brasil?",
+        "en": "What does cyber insecurity cost Brazil?"
       },
       "summary": {
-        "pt": "Segunda reunião, com debate sobre o custo econômico e social da insegurança cibernética no Brasil.",
-        "en": "The second meeting included discussion of the economic and social cost of cyber insecurity in Brazil."
+        "pt": "Na segunda reunião da FPCIBERSEG, os participantes discutiram os prejuízos econômicos e sociais dos incidentes digitais.",
+        "en": "At the second FPCIBERSEG meeting, participants discussed the economic and social costs of cyber incidents."
       },
       "body": {
         "pt": [
-          "Realizada em 28 de maio de 2025, a reunião também tratou de alterações no estatuto e da eleição de cargos da comissão executiva. O registro do Senado permite consultar os resultados e as intervenções."
+          "A Frente se reuniu em 28 de maio de 2025, no Plenário 3 do Senado. Também estavam na pauta mudanças no estatuto e a eleição para cargos da comissão executiva."
         ],
         "en": [
-          "Held on 28 May 2025, the meeting also addressed changes to the rules and appointments to the executive committee. The Senate record provides the outcomes and contributions."
+          "The front met on 28 May 2025 in Senate committee room 3. Members also considered amendments to the bylaws and elections to the executive committee."
         ]
       },
       "date": "2025-05-28",
@@ -2681,8 +2659,8 @@
         "en": "28 May 2025"
       },
       "type": {
-        "pt": "Agenda parlamentar",
-        "en": "Parliamentary activity"
+        "pt": "Reunião da Frente",
+        "en": "Parliamentary front meeting"
       },
       "sourceLabel": "Senado Federal",
       "sourceUrl": "https://legis.senado.leg.br/atividade/comissoes/comissao/2716/reuniao/13626"
@@ -2690,19 +2668,19 @@
     {
       "id": "front-hearing",
       "title": {
-        "pt": "Audiência sobre o Marco Legal da Cibersegurança",
-        "en": "Hearing on the cybersecurity framework"
+        "pt": "Frente Parlamentar debate o Marco Legal da Cibersegurança",
+        "en": "Parliamentary front discusses Brazil’s cybersecurity bill"
       },
       "summary": {
-        "pt": "Terceira reunião da FPCIBERSEG, dedicada à discussão do PL 4752/2025.",
-        "en": "FPCIBERSEG's third meeting, dedicated to discussion of Bill 4752/2025."
+        "pt": "A FPCIBERSEG dedicou sua terceira reunião ao PL 4.752/2025, que propõe regras nacionais de cibersegurança.",
+        "en": "FPCIBERSEG devoted its third meeting to PL 4.752/2025, a bill proposing a national cybersecurity framework."
       },
       "body": {
         "pt": [
-          "A audiência ocorreu em 4 de novembro de 2025. A página oficial do Senado reúne os registros da discussão. O encontro integra o histórico de debate da proposta e não corresponde à aprovação de uma lei."
+          "A audiência ocorreu em 4 de novembro de 2025, no Plenário 3 do Senado. Os participantes discutiram o texto do projeto."
         ],
         "en": [
-          "The hearing took place on 4 November 2025. The Senate's official page provides records of the discussion. The meeting forms part of the debate on the proposal and does not constitute enactment of a law."
+          "The hearing took place on 4 November 2025 in Senate committee room 3. The meeting focused on discussion of the bill."
         ]
       },
       "date": "2025-11-04",
@@ -2711,8 +2689,8 @@
         "en": "4 November 2025"
       },
       "type": {
-        "pt": "Agenda parlamentar",
-        "en": "Parliamentary activity"
+        "pt": "Audiência pública",
+        "en": "Public hearing"
       },
       "sourceLabel": "Senado Federal",
       "sourceUrl": "https://legis.senado.leg.br/atividade/comissoes/comissao/2716/reuniao/14171"
@@ -2720,29 +2698,25 @@
     {
       "id": "rsa2025",
       "title": {
-        "pt": "Participação relatada na RSA Conference",
-        "en": "Reported participation in RSA Conference"
+        "pt": "IBDCyber na RSA Conference",
+        "en": "IBDCyber at RSA Conference"
       },
       "summary": {
-        "pt": "A apresentação institucional inclui a RSA Conference entre as participações de 2025.",
-        "en": "The institutional presentation lists RSA Conference among the activities reported for 2025."
+        "pt": "O Instituto participou da edição de 2025 da conferência internacional de cibersegurança.",
+        "en": "The Institute took part in the 2025 edition of the international cybersecurity conference."
       },
       "body": {
-        "pt": [
-          "O material fornecido pelo Instituto associa essa participação ao diálogo sobre cibersegurança e à agenda internacional. Esta entrada reproduz o alcance do registro institucional: a fonte informa o ano, sem detalhar a data ou resultados específicos."
-        ],
-        "en": [
-          "The material supplied by the Institute associates this participation with cybersecurity discussion and the international agenda. This entry preserves the scope of that record: the source gives a year without specifying the date or particular outcomes."
-        ]
+        "pt": [],
+        "en": []
       },
       "date": "2025",
       "displayDate": {
-        "pt": "2025 | ano informado pelo Instituto",
-        "en": "2025 | year reported by the Institute"
+        "pt": "2025",
+        "en": "2025"
       },
       "type": {
-        "pt": "Participação institucional",
-        "en": "Institutional participation"
+        "pt": "Atividade internacional",
+        "en": "International event"
       },
       "sourceLabel": "Apresentação institucional do IBDCyber",
       "sourceUrl": "https://drive.google.com/file/d/1soc9H5SItfho9lnlMgRBPLny8xpMlP7a/view"
@@ -2750,29 +2724,25 @@
     {
       "id": "mission2024",
       "title": {
-        "pt": "Missão relatada a Pittsburgh e Washington, D.C.",
-        "en": "Reported mission to Pittsburgh and Washington, D.C."
+        "pt": "Missão a Pittsburgh e Washington, D.C.",
+        "en": "Mission to Pittsburgh and Washington, D.C."
       },
       "summary": {
-        "pt": "Registro institucional de intercâmbio nos Estados Unidos em 2024.",
-        "en": "An institutional record of an exchange visit to the United States in 2024."
+        "pt": "A missão do IBDCyber nos Estados Unidos passou pelas duas cidades para uma troca de experiências sobre cibersegurança.",
+        "en": "IBDCyber visited both US cities to exchange views on cybersecurity."
       },
       "body": {
-        "pt": [
-          "A apresentação fornecida pelo IBDCyber menciona a missão como oportunidade de intercâmbio sobre cibersegurança. A fonte informa as cidades e o ano."
-        ],
-        "en": [
-          "The presentation supplied by IBDCyber describes the mission as an opportunity to exchange experience on cybersecurity. The source gives the cities and year."
-        ]
+        "pt": [],
+        "en": []
       },
       "date": "2024",
       "displayDate": {
-        "pt": "2024 | ano informado pelo Instituto",
-        "en": "2024 | year reported by the Institute"
+        "pt": "2024",
+        "en": "2024"
       },
       "type": {
-        "pt": "Participação institucional",
-        "en": "Institutional participation"
+        "pt": "Atividade internacional",
+        "en": "International event"
       },
       "sourceLabel": "Apresentação institucional do IBDCyber",
       "sourceUrl": "https://drive.google.com/file/d/1soc9H5SItfho9lnlMgRBPLny8xpMlP7a/view"
@@ -2780,78 +2750,82 @@
     {
       "id": "reuniao-diretoria-2026-11-05",
       "title": {
-        "pt": "Reunião de Diretoria do IBDCyber",
-        "en": "IBDCyber Board Meeting"
+        "pt": "Pauta da reunião de diretoria do IBDCyber",
+        "en": "IBDCyber board meeting agenda"
       },
       "summary": {
-        "pt": "Comunicado histórico: reunião prevista para 5 de novembro de 2026, às 15h. Resultados ainda não publicados.",
-        "en": "Archived announcement: meeting scheduled for November 5, 2026 at 3:00 p.m. Outcomes not yet published."
+        "pt": "O IBDCyber convocou a diretoria para 5 de novembro de 2026, às 15h, no horário de Brasília.",
+        "en": "IBDCyber scheduled a board meeting for 5 November 2026 at 3 p.m. Brasília time (UTC−3)."
       },
       "body": {
         "pt": [
-          "Comunicado publicado em 3 de novembro de 2026 para reunião prevista em 5 de novembro, às 15h, horário de Brasília. A data anunciada já passou. A realização da reunião e seus resultados ainda não foram confirmados neste portal. A pauta abaixo preserva o anúncio original."
+          "O comunicado de 3 de novembro incluiu quatro pontos na pauta."
         ],
         "en": [
-          "Announcement published on November 3, 2026 for a meeting scheduled for November 5 at 3:00 p.m., Brasília time. The announced date has passed. The meeting and its outcomes have not yet been confirmed on this website. The agenda below preserves the original announcement."
+          "The announcement of 3 November listed four items for discussion."
         ]
       },
       "agenda": {
         "pt": [
-          "Cenário pós-eleições;",
-          "Audiência pública no Senado;",
-          "Marco Legal da Cibersegurança;",
-          "Demais assuntos de interesse."
+          "Cenário pós-eleitoral",
+          "Audiência pública no Senado",
+          "Marco Legal da Cibersegurança",
+          "Outros assuntos de interesse da diretoria"
         ],
         "en": [
-          "Post-election landscape;",
-          "Public hearing in the Brazilian Senate;",
-          "Cybersecurity Legal Framework;",
-          "Other matters of interest."
+          "Post-election landscape",
+          "Public hearing in the Senate",
+          "Cybersecurity framework bill",
+          "Other board business"
         ]
       },
       "date": "2026-11-05",
       "startDate": "2026-11-05T15:00:00-03:00",
       "timezone": "America/Sao_Paulo",
       "displayDate": {
-        "pt": "5 de novembro de 2026, às 15h",
-        "en": "November 5, 2026, 3:00 p.m."
+        "pt": "5 de novembro de 2026",
+        "en": "5 November 2026"
       },
       "type": {
-        "pt": "Comunicado histórico",
-        "en": "Archived announcement"
+        "pt": "Comunicado",
+        "en": "Announcement"
       },
       "sourceType": "institutional-notice",
       "sourceLabel": "IBDCyber",
-      "sourceDate": "2026-11-03"
+      "sourceDate": "2026-11-03",
+      "listing": {
+        "pt": "A pauta anunciada incluiu o cenário pós-eleitoral, a audiência no Senado e o Marco Legal da Cibersegurança.",
+        "en": "The proposed agenda included the election aftermath, the Senate hearing and the cybersecurity framework bill."
+      }
     },
     {
       "id": "requerimento-102-2026-ia-ciberseguranca",
       "title": {
-        "pt": "REQ 102/2026: da proposta à audiência",
-        "en": "Request 102/2026: from proposal to hearing"
+        "pt": "Jorge Seif pede audiência sobre inteligência artificial",
+        "en": "Jorge Seif requests a hearing on artificial intelligence"
       },
       "summary": {
-        "pt": "Registro da preparação do debate realizado em 9 de dezembro de 2026 na CCT. A cobertura reúne vídeo e documentos oficiais.",
-        "en": "Background to the hearing held by CCT on 9 December 2026. Coverage includes video and official documents."
+        "pt": "No Requerimento 102/2026, o senador propôs discutir os riscos de sistemas de IA que executam tarefas por conta própria.",
+        "en": "In request 102/2026, the senator called for a discussion of the risks posed by AI systems that perform tasks on their own."
       },
       "date": "2026-11-18",
       "reviewedAt": "2026-12-11",
       "displayDate": {
-        "pt": "Registro de novembro de 2026",
-        "en": "November 2026 record"
+        "pt": "18 de novembro de 2026",
+        "en": "18 November 2026"
       },
       "type": {
-        "pt": "Registro preparatório",
-        "en": "Preparatory record"
+        "pt": "Requerimento",
+        "en": "Hearing request"
       },
       "sourceLabel": "Senado Federal",
       "sourceUrl": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176454",
       "body": {
         "pt": [
-          "A audiência foi realizada em 9 de dezembro de 2026. Este registro preserva o histórico de preparação do debate. A cobertura atualizada está disponível no link abaixo."
+          "Seif também pediu que a comissão examinasse a disputa entre Estados Unidos e China pelo desenvolvimento de modelos avançados de IA. A audiência de 9 de dezembro atendeu a esse pedido e ao Requerimento 103/2026."
         ],
         "en": [
-          "The hearing took place on 9 December 2026. This entry preserves the background to the debate. Updated coverage is linked below."
+          "Seif also asked the committee to examine US-China competition over advanced AI models. The 9 December hearing addressed both this request and request 103/2026."
         ]
       },
       "relatedSources": [
@@ -2875,8 +2849,8 @@
         "en": "Senate committee examined the impact of AI on cybersecurity"
       },
       "summary": {
-        "pt": "Em 9 de dezembro, a Comissão de Ciência e Tecnologia do Senado realizou audiência pública sobre os riscos da inteligência artificial e a proteção dos serviços digitais no Brasil.",
-        "en": "On 9 December, the Brazilian Senate’s Science and Technology Committee held a public hearing on AI risks and the protection of digital services in Brazil."
+        "pt": "Em 9 de dezembro, a Comissão de Ciência e Tecnologia do Senado ouviu especialistas sobre os riscos da inteligência artificial para a segurança digital.",
+        "en": "On 9 December, the Brazilian Senate’s Science and Technology Committee heard from experts on how AI affects digital security."
       },
       "date": "2026-12-09",
       "reviewedAt": "2026-12-16",
@@ -2886,8 +2860,8 @@
         "en": "9 December 2026"
       },
       "type": {
-        "pt": "Audiência realizada",
-        "en": "Completed hearing"
+        "pt": "Audiência pública",
+        "en": "Public hearing"
       },
       "sourceLabel": "Senado Federal",
       "sourceUrl": "https://legis.senado.leg.br/atividade/comissoes/comissao/1363/reuniao/15137",
@@ -2902,7 +2876,7 @@
         ],
         "en": [
           "At the request of Senator Jorge Seif, the committee heard from experts on the risks of autonomous agents and advances in frontier AI models. Speakers also discussed US-China technology competition. The hearing followed requests 102 and 103/2026.",
-          "The official outcome lists representatives from Anatel, GSI, Abin, the National Cyber Defence School and technology companies. The session combined in-person and remote participation."
+          "Representatives of Anatel, GSI, Abin, the National Cyber Defence School and technology companies took part in person and by video link."
         ]
       },
       "sections": [
@@ -2924,17 +2898,17 @@
         },
         {
           "heading": {
-            "pt": "Governança, riscos e capacidade de resposta",
-            "en": "Governance, risk and response capabilities"
+            "pt": "Como distinguir uma falha de um ataque?",
+            "en": "How can teams tell a failure from an attack?"
           },
           "paragraphs": {
             "pt": [
-              "A apresentação disponibilizada pelo GSI trata da governança da IA ao longo de seu ciclo de vida, do desenvolvimento ao monitoramento, distinguindo falhas não intencionais de ameaças deliberadas.",
-              "O material apresentado pela Cisco aborda a redução do tempo disponível para reagir à exploração de vulnerabilidades e o papel dos governos na segurança cibernética. As apresentações estão disponíveis abaixo para consulta direta."
+              "O Gabinete de Segurança Institucional (GSI) mostrou por que é preciso acompanhar os sistemas de IA desde o desenvolvimento até o uso cotidiano. Uma falha pode decorrer de um erro ou de uma ação deliberada.",
+              "A Cisco chamou a atenção para o pouco tempo que as equipes têm para reagir quando alguém começa a explorar uma vulnerabilidade."
             ],
             "en": [
-              "The presentation published by GSI examines AI governance across its lifecycle, from development to monitoring, distinguishing unintentional failures from deliberate threats.",
-              "Cisco’s presentation addresses the shrinking time available to respond to vulnerability exploitation and the role of governments in cybersecurity. Both presentations are linked below."
+              "Brazil’s Institutional Security Office (GSI) explained why AI systems need oversight from development through everyday use. A failure can stem from a mistake or a deliberate act.",
+              "Cisco highlighted how little time teams have to respond once someone starts exploiting a vulnerability."
             ]
           }
         }
@@ -3040,7 +3014,11 @@
           "time": "40:08",
           "uploadedAt": "2026-12-15"
         }
-      ]
+      ],
+      "listing": {
+        "pt": "Como proteger os serviços digitais diante dos avanços da IA? A audiência reuniu representantes do governo e de empresas de tecnologia.",
+        "en": "How can Brazil protect digital services as AI advances? Government officials and technology companies discussed the risks at a Senate hearing."
+      }
     }
   ],
   "carousel": {
