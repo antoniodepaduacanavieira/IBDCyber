@@ -57,9 +57,9 @@ def enhance(directory, root):
                 meta = meta.replace('content="summary"', 'content="summary_large_image"')
                 meta += f'<meta property="og:image" content="{cover}"><meta property="og:image:alt" content="{alt}"><meta name="twitter:image" content="{cover}"><meta name="twitter:image:alt" content="{alt}">'
                 schema['image'] = cover
-                schema['video'] = {'@type':'VideoObject','name':media['title'][lang],'description':media['description'][lang],
-                    'thumbnailUrl':base + media['poster'],'contentUrl':base + media['video'],'duration':media['duration'],
-                    'inLanguage':'pt-BR','uploadDate':media['uploadedAt']}
+                schema['video'] = [{'@type':'VideoObject','name':clip['title'][lang],'description':clip.get('description',item['summary'])[lang],
+                    'thumbnailUrl':base + clip['poster'],'contentUrl':base + clip['video'],'duration':clip['duration'],
+                    'inLanguage':'pt-BR','uploadDate':clip['uploadedAt']} for clip in [*item['edits'],media]]
             text = text.replace('</head>', meta+'<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('</','<\\/')+'</script></head>')
         text = re.sub(r'(<link rel="alternate" hreflang="[^"]+" href=")([^"]+)',
                       lambda m: m[1] + urljoin(canonical, m[2]), text)

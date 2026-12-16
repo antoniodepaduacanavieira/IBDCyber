@@ -32,18 +32,25 @@ def hearing_links(item,lang):
     t=lambda pt,en: pt if lang=='pt' else en
     press=item['press']
     return f'''<div class="cct-article cct-inner">
-    <div><a class="button" href="{escape(item['videoUrl'])}">{t('Audiência completa no YouTube','Full hearing on YouTube')} ↗</a></div>
+    <div class="buttons"><a class="button" href="#videos">{t("Ver vídeos da CCT","Watch CCT videos")} ↓</a><a class="text-link" href="{escape(item['videoUrl'])}">{t('Audiência completa no YouTube','Full hearing on YouTube')} ↗</a></div>
     <a class="cct-press" href="{escape(press['url'])}"><span>{t('Agência Senado · 14 dez','Agência Senado · 14 Dec · In Portuguese')}</span><strong>{escape(press['label'][lang])}</strong><span aria-hidden="true">↗</span></a>
     </div>'''
 
+
 def hearing_media(item,lang):
     t=lambda pt,en: pt if lang=='pt' else en
-    m=item['media']
-    return f'''<section class="cct-media cct-article">
-    <h2>{t('Participação do IBDCyber','IBDCyber’s contribution')}</h2>
-    <p>{escape(m['description'][lang])}</p>
-    <div class="cct-film">
-    <video controls playsinline preload="none" aria-label="{escape(m['title'][lang])}" poster="/{m['poster']}" src="/{m['video']}" width="1280" height="720"></video>
-    <div class="cct-caption"><span>02:13 · {t('Português com legendas e Libras','Portuguese audio and captions, Brazilian Sign Language')}</span><a href="/{m['video']}">{t('Abrir MP4','Open MP4')}</a></div>
-    <a href="{escape(item['clipUrl'])}">{t('Trecho no acervo da TV Senado','Excerpt in the TV Senado archive')} ↗</a>
+    def film(m):
+        title=escape(m['title'][lang])
+        label=title if m is not item['media'] else t('Participação do IBDCyber','IBDCyber’s contribution')
+        return f'''<div class="cct-film">
+        <video controls playsinline preload="none" aria-label="{title}" poster="/{m['poster']}" src="/{m['video']}" width="1280" height="720"></video>
+        <div class="cct-caption"><span>{m['time']}</span><a href="/{m['video']}" aria-label="{t('Abrir MP4','Open MP4')} · {title}">{t('Abrir MP4','Open MP4')} ↗</a></div>
+        <h3>{label}</h3></div>'''
+    return f'''<section class="cct-media" id="videos" aria-labelledby="cct-heading">
+    <div class="wrap"><p class="eyebrow">TV Senado · CCT · 09/12/2026</p>
+    <h2 id="cct-heading">{t('A audiência em vídeo','Hearing videos')}</h2>
+    <p>{t('Os três vídeos têm áudio e legendas em português e interpretação em Libras.','All three videos include Portuguese audio and captions, with Brazilian Sign Language interpretation.')}</p>
+    <div class="cct-gallery">{''.join(film(m) for m in [*item['edits'],item['media']])}</div>
+    <div class="cct-note"><p>{escape(item['media']['description'][lang])}</p>
+    <a href="{escape(item['clipUrl'])}">{t('Trecho no acervo da TV Senado','Excerpt in the TV Senado archive')} ↗</a></div>
     </div></section>'''

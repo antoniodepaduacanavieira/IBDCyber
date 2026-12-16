@@ -84,3 +84,11 @@ document.querySelectorAll('[data-carousel]').forEach(carousel=>{
   },100);
 });
 
+
+document.querySelectorAll('.cct-gallery video').forEach(player => {
+  player.addEventListener('play', () => {
+    document.querySelectorAll('.cct-gallery video').forEach(other => {
+      if (other !== player) other.pause();
+    });
+  });
+});

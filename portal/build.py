@@ -95,8 +95,9 @@ for lang in ['pt','en']:
     body+='<section><h2>'+tx(lang,'Documentos e cobertura','Documents and coverage')+'</h2><ul>'+''.join('<li><a href="'+esc(s.get('urlByLanguage',{}).get(lang,s['url']))+'">'+esc(s['label'][lang])+'</a></li>' for s in item['relatedSources'] if not item.get('media') or s['url'] not in (item['videoUrl'],item['clipUrl'],item['press']['url']))+'</ul></section>'
    if item.get('newsArticle'):
     body+='<div class="share-story"><button class="button light" type="button" data-share-story>'+tx(lang,'Compartilhar esta cobertura','Share this coverage')+'</button><p data-share-status role="status"></p></div>'
+   body+='</article></div>'
    if item.get('media'): body+=hearing_media(item,lang)
-   body+='</article></div></main>'
+   body+='</main>'
    save(detail(kind,item,lang),title,summary,body,parent,lang,detail(kind,item,'en' if lang=='pt' else 'pt'))
    index[lang].append({'title':title,'description':summary,'text':' '.join(paras+([item['media']['description'][lang]] if item.get('media') else [])+item.get('agenda',{}).get(lang,[])+[v for s in item.get('sections',[]) for v in s['paragraphs'][lang]]),'url':detail(kind,item,lang)})
  title=tx(lang,'Mapa do site','Site map');body='<main id="main">'+heading(lang,title,tx(lang,'Navegação','Navigation'),tx(lang,'Todas as páginas do portal em um só lugar.','All portal pages in one place.'))+'<section class="section"><div class="wrap"><ul class="sitemap-list">'+''.join('<li>'+link(id,lang)+'</li>' for id in pages)+'</ul></div></section></main>'
