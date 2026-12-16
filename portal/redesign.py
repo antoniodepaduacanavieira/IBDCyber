@@ -42,15 +42,16 @@ def hearing_media(item,lang):
     def film(m):
         title=escape(m['title'][lang])
         label=title if m is not item['media'] else t('Participação do IBDCyber','IBDCyber’s contribution')
+        source=m.get(lang,m)
         return f'''<div class="cct-film">
-        <video controls playsinline preload="none" aria-label="{title}" poster="/{m['poster']}" src="/{m['video']}" style="width:100%;max-width:100%;height:auto;aspect-ratio:16/9;object-fit:contain"></video>
-        <div class="cct-caption"><span>{m['time']}</span><a href="/{m['video']}" aria-label="{t('Abrir MP4','Open MP4')} · {title}">{t('Abrir MP4','Open MP4')} ↗</a></div>
+        <video controls playsinline preload="none" aria-label="{title}" poster="/{source['poster']}" src="/{source['video']}" style="width:100%;max-width:100%;height:auto;aspect-ratio:16/9;object-fit:contain"></video>
+        <div class="cct-caption"><span>{m['time']}</span><a href="/{source['video']}" aria-label="{t('Abrir MP4','Open MP4 with English subtitles')} · {title}">{t('Abrir MP4','Open MP4 with English subtitles')} ↗</a></div>
         <h3>{label}</h3></div>'''
     return f'''<section class="cct-media" id="videos" aria-labelledby="cct-heading">
     <div class="wrap"><p class="eyebrow">TV Senado · CCT · 09/12/2026</p>
     <h2 id="cct-heading">{t('A audiência em vídeo','Hearing videos')}</h2>
-    <p>{t('Os três vídeos têm áudio e legendas em português e interpretação em Libras.','All three videos include Portuguese audio and captions, with Brazilian Sign Language interpretation.')}</p>
+    <p>{t('Os três vídeos têm áudio e legendas em português e interpretação em Libras.','All three videos have Portuguese audio, English subtitles and Brazilian Sign Language interpretation.')}</p>
     <div class="cct-gallery">{''.join(film(m) for m in [*item['edits'],item['media']])}</div>
     <div class="cct-note"><p>{escape(item['media']['description'][lang])}</p>
-    <a href="{escape(item['videoUrl'])}">{t('Trecho no acervo da TV Senado','Excerpt in the TV Senado archive')} ↗</a></div>
+    <a href="{escape(item['videoUrl'])}">{t('Assista à audiência completa na TV Senado','Watch the full hearing on TV Senado')} ↗</a></div>
     </div></section>'''

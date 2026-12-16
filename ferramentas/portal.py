@@ -20,6 +20,9 @@ DIST = PORTAL / 'dist'
 
 # These large media files already live at the hosting root.
 HOSTED = {
+    'IBDCyber_resumo_curto_legendas_EN.mp4': '1e41a70a8ad1fbf3b9fea1a432a58bc6f4908c223b052979f9698abdf72e9ba3',
+    'IBDCyber_resumo_40min_720p_legendas_EN.mp4': '9e5c58139fab69b591c3949127d1233664cf2846c8f4e631e26ced22160c7412',
+    'diego-cct-2026-EN.mp4': 'aee7ace31a07f803293f823403378865edc4970c4e5e7e9f33337a951c9f21fc',
     'IBDCyber_resumo_curto_site_legendado.mp4': 'b32c096f89a96610335d85986736ff6653535c8d991d8d8ff6ac28be5c2c6740',
     'IBDCyber_resumo_40min_720p_legendado.mp4': '43bab7805f0551f67e968f5570a73c38174d36361eafd5826f8b7267052be9b8',
 }

@@ -3048,7 +3048,12 @@
           "pt": "Mesa da audiência pública da CCT no Senado Federal. Imagem da TV Senado.",
           "en": "Panel at the Senate committee hearing. Image from TV Senado."
         },
-        "time": "02:13"
+        "time": "02:13",
+        "en": {
+          "video": "diego-cct-2026-EN.mp4",
+          "poster": "assets/diego-cct-2026-en.jpg",
+          "uploadedAt": "2026-12-16"
+        }
       },
       "press": {
         "url": "https://www12.senado.leg.br/noticias/materias/2026/12/14/debatedores-pedem-agencia-para-coordenar-defesa-contra-ataques-digitais",
@@ -3067,7 +3072,12 @@
           "poster": "assets/cct-curto.jpg",
           "duration": "PT9M41.5S",
           "time": "09:42",
-          "uploadedAt": "2026-12-15"
+          "uploadedAt": "2026-12-15",
+          "en": {
+            "video": "IBDCyber_resumo_curto_legendas_EN.mp4",
+            "poster": "assets/cct-curto-en.jpg",
+            "uploadedAt": "2026-12-16"
+          }
         },
         {
           "title": {
@@ -3078,7 +3088,12 @@
           "poster": "assets/cct-ampliado.jpg",
           "duration": "PT40M8.21S",
           "time": "40:08",
-          "uploadedAt": "2026-12-15"
+          "uploadedAt": "2026-12-15",
+          "en": {
+            "video": "IBDCyber_resumo_40min_720p_legendas_EN.mp4",
+            "poster": "assets/cct-ampliado-en.jpg",
+            "uploadedAt": "2026-12-16"
+          }
         }
       ],
       "listing": {

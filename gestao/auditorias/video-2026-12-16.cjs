@@ -22,6 +22,14 @@ const assert=require('node:assert/strict');
    const area=p.locator('main > .cct-media:last-child');
    const films=area.locator('video');
    assert.equal(await films.count(),3);
+   const full=area.locator('.cct-note a');
+   assert.equal(await full.getAttribute('href'),'https://www.youtube.com/watch?v=awPkkn38wXU');
+   assert.ok((await full.innerText()).includes(lang==='pt'?'Assista à audiência completa na TV Senado':'Watch the full hearing on TV Senado'));
+   const expected=lang==='en'?['IBDCyber_resumo_curto_legendas_EN.mp4','IBDCyber_resumo_40min_720p_legendas_EN.mp4','diego-cct-2026-EN.mp4']:['IBDCyber_resumo_curto_site_legendado.mp4','IBDCyber_resumo_40min_720p_legendado.mp4','assets/diego-cct-2026.mp4'];
+   for(const [i,file] of expected.entries()){
+    assert.equal(await films.nth(i).getAttribute('src'),'../../../'+file);
+    assert.equal(await area.locator('.cct-caption a').nth(i).getAttribute('href'),'../../../'+file);
+   }
    assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
    assert.equal(await films.evaluateAll(v=>v[0].offsetTop===v[2].offsetTop),width>925);
    assert.match(await area.innerText(),/Diego de Araújo, (diretor-presidente do|president of) IBDCyber/);
