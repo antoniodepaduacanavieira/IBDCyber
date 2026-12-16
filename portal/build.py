@@ -124,7 +124,7 @@ for lang in ['pt','en']:
    if img:body+=f'<figure><img src="/assets/{img}.png" alt="{esc(title)}"><figcaption>{tx(lang,"Registro da apresentação institucional do IBDCyber.","Image from the IBDCyber institutional presentation.")}</figcaption></figure>'
    if item.get('media'):
     body+=hearing_links(item,lang)
-   body+=''.join('<p>'+esc(p)+'</p>' for p in paras)
+   body+=''.join('<p>'+esc(p)+'</p>' for p in paras if kind!='knowledge' or p.strip()!=summary.strip())
    for s in item.get('sections',[]):
     body+='<section><h2>'+esc(s['heading'][lang])+'</h2>'+''.join('<p>'+esc(v)+'</p>' for v in s['paragraphs'][lang])+'</section>'
    if item.get('agenda'): body+='<h2>'+tx(lang,'Pauta','Agenda')+'</h2><ul>'+''.join('<li>'+esc(topic)+'</li>' for topic in item['agenda'][lang])+'</ul>'
@@ -158,4 +158,3 @@ make_portable(DIST)
 from production import enhance
 enhance(DIST, ROOT)
 print('Built',len(list(DIST.rglob('index.html'))),'portable HTML routes')
-
